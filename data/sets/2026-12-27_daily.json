@@ -1,0 +1,130 @@
+{
+ "set_id": "2026-12-27_daily",
+ "title": "今日送题·双代号网络图",
+ "date": "2026-12-27",
+ "status": "pending",
+ "study": {
+  "vocab": [
+   {
+    "word": "factor",
+    "phonetic": "/ˈfæktər/",
+    "mnemonic": "fact(做)+or→起作用的东西→因素",
+    "sentence": "Cost is a key factor."
+   },
+   {
+    "word": "gather",
+    "phonetic": "/ˈɡæðər/",
+    "mnemonic": "gath(聚)+er→聚到一起→收集",
+    "sentence": "Gather your notes before class."
+   },
+   {
+    "word": "habit",
+    "phonetic": "/ˈhæbɪt/",
+    "mnemonic": "hab(有)+it→一直有的→习惯",
+    "sentence": "Reading is a good habit."
+   },
+   {
+    "word": "feature",
+    "phonetic": "/ˈfiːtʃər/",
+    "mnemonic": "feat(做)+ure→做出来的样子→特征",
+    "sentence": "This phone has a new feature."
+   },
+   {
+    "word": "general",
+    "phonetic": "/ˈdʒenrəl/",
+    "mnemonic": "gener(种类)+al→各类的→一般的",
+    "sentence": "In general, prices rose."
+   },
+   {
+    "word": "happen",
+    "phonetic": "/ˈhæpən/",
+    "mnemonic": "hap(运气)+en→碰上→发生",
+    "sentence": "What happened yesterday?"
+   },
+   {
+    "word": "focus",
+    "phonetic": "/ˈfəʊkəs/",
+    "mnemonic": "foc(火)+us→火的中心→焦点",
+    "sentence": "Focus on the key points."
+   },
+   {
+    "word": "goal",
+    "phonetic": "/ɡəʊl/",
+    "mnemonic": "g(走)+oal→要走到的终点→目标",
+    "sentence": "Set a clear goal."
+   },
+   {
+    "word": "handle",
+    "phonetic": "/ˈhændl/",
+    "mnemonic": "hand(手)+le→上手拿→处理",
+    "sentence": "Handle the problem calmly."
+   },
+   {
+    "word": "former",
+    "phonetic": "/ˈfɔːmər/",
+    "mnemonic": "form(形)+er→先前的形状→从前的",
+    "sentence": "The former manager left."
+   }
+  ],
+  "lecture_blocks": [
+   {
+    "heading": "双代号网络图与关键线路",
+    "body": "箭线表**工作**、节点表**事件**。**顺推**最早时间 ES=max紧前EF，EF=ES+持续时间；**逆推**最迟时间 LF=min紧后LS，LS=LF−持续时间。**总时差 TF=LS−ES**，TF=0为**关键工作**，连成**关键线路**决定总工期。禁忌：无循环回路、无双向箭头、节点编号不重复。虚工作只表逻辑，持续时间为0。",
+    "mnemonic": "顺推取大、逆推取小、时差为零、命悬一线"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "id": "q1",
+   "kind": "vocab_quiz",
+   "category": "英语抽考（前缀已打散）",
+   "prompt": "写出下列5个词的中文释义",
+   "items": [
+    "quit",
+    "permit",
+    "urge",
+    "range",
+    "satisfy"
+   ]
+  },
+  {
+   "id": "q2",
+   "kind": "order",
+   "category": "复习题·薄弱点",
+   "prompt": "请按正确顺序点击排列范围管理五步：",
+   "options": [
+    "控制范围",
+    "规划范围",
+    "确认范围",
+    "定义范围",
+    "创建WBS"
+   ]
+  },
+  {
+   "id": "q3",
+   "kind": "choice",
+   "category": "工管·进度管理【依据】丁士昭进度章·单选（待官方大纲）",
+   "prompt": "双代号网络图中虚工作的作用是",
+   "options": [
+    "消耗资源",
+    "表示逻辑关系",
+    "缩短工期",
+    "代替关键工作"
+   ]
+  },
+  {
+   "id": "q4",
+   "kind": "calc",
+   "category": "工管·成本管理【依据】丁士昭成本章·计算（挣值法）",
+   "prompt": "EV=200万、AC=220万、PV=170万，求CV、SV、CPI、SPI并判断"
+  },
+  {
+   "id": "q5",
+   "kind": "term",
+   "category": "管理学真题名解【依据】管理学·控制·名解",
+   "prompt": "名词解释：同期控制"
+  }
+ ],
+ "grading": null
+}

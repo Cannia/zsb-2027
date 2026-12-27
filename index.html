@@ -1,0 +1,102 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>专升本自习室</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0d1117;color:#e8e6df;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;padding-bottom:76px}
+header{position:sticky;top:0;background:#11161f;padding:12px 16px;border-bottom:1px solid #232a35;z-index:5}
+h1{font-size:18px;margin:0 0 8px}.cd{display:flex;gap:8px}.cd div{flex:1;background:#171d28;border:1px solid #262f3d;border-radius:10px;padding:8px;text-align:center;font-size:13px}.cd b{color:#f5b942;font-size:20px;font-variant-numeric:tabular-nums}
+main{padding:14px 16px;max-width:640px;margin:auto}.card{background:#151b25;border:1px solid #242d3b;border-radius:12px;padding:14px;margin:0 0 12px}
+.card h3{margin:0 0 6px;font-size:16px}.muted{color:#9aa4b2;font-size:13px}.tag{display:inline-block;background:#1d2a3a;color:#5ec8e6;border-radius:6px;padding:2px 8px;font-size:12px;margin-right:6px}
+button{background:#f5b942;color:#191204;border:0;border-radius:10px;padding:13px 18px;font-size:16px;font-weight:700;width:100%;cursor:pointer}
+button.ghost{background:#1d2634;color:#e8e6df}button:disabled{opacity:.4}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:#11161f;border-top:1px solid #232a35;padding-bottom:env(safe-area-inset-bottom)}
+nav button{flex:1;background:none;color:#9aa4b2;border-radius:0;padding:14px 0;font-size:15px}nav button.on{color:#f5b942}
+.word{cursor:pointer}.word .sent{display:none;color:#5ec8e6;margin-top:8px}.word.open .sent{display:block}
+.fuzzy{float:right;background:#26303f;color:#c9d2de;padding:5px 10px;font-size:13px;width:auto}.fuzzy.on{background:#f5b942;color:#191204}
+.mn{background:#1c1710;border:1px solid #4a3a1a;border-radius:10px;padding:12px;margin:10px 0}.mn b{color:#f5b942}
+input,textarea{width:100%;background:#0f141c;color:#e8e6df;border:1px solid #2b3544;border-radius:8px;padding:11px;font-size:16px;margin:5px 0}
+.opt{display:block;width:100%;text-align:left;background:#1a222f;color:#e8e6df;margin:7px 0;font-weight:400}.opt.sel{outline:2px solid #5ec8e6}
+.bar{height:8px;background:#232d3b;border-radius:5px;overflow:hidden}.bar i{display:block;height:100%;background:#f5b942}
+.chip{display:inline-block;background:#1d2634;border-radius:8px;padding:6px 10px;margin:4px 4px 0 0}
+.hidden{display:none!important}.q{margin-bottom:18px}.q p{font-weight:700}
+</style></head><body>
+<header><h1>🎓 专升本自习室</h1><div class="cd"><div id="cd1">—</div><div id="cd2">—</div></div></header>
+<main id="view"><p class="muted">加载中…</p></main>
+<nav><button data-tab="pending" class="on">待考</button><button data-tab="ledger">清账本</button><button data-tab="pocket" id="tabPocket">口诀口袋</button></nav>
+<script>
+var DB=null,curSet=null,examMode=false,fuzzy={},orderSel={};
+function $(s){return document.querySelector(s)}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function fetchJSON(p){return fetch(p+'?t='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw r.status;return r.json()})}
+function days(to){var n=new Date();n.setHours(0,0,0,0);return Math.round((new Date(to+'T00:00:00')-n)/864e5)}
+function countdown(){var m=DB.milestones,d1=days(m.prereg_start);
+ $('#cd1').innerHTML=d1>0?('距预报名 1.12<br><b>'+d1+'</b> 天'):('距缴费截止 1.23<br><b>'+Math.max(days(m.pay_deadline),0)+'</b> 天');
+ $('#cd2').innerHTML='距统考 3.27<br><b>'+days(m.exam_date)+'</b> 天';}
+function bold(s){return esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\n/g,'<br>')}
+function showPending(){examMode=false;$('#tabPocket').disabled=false;
+ var h='<h2>待作答队列（'+DB.pending_sets.length+' 套）</h2>';
+ DB.pending_sets.forEach(function(s,i){h+='<div class="card" onclick="openSet(\''+s.set_id+'\')"><h3>'+(i===0?'📌 ':'')+esc(s.title)+'</h3><span class="tag">'+esc(s.tag||s.type)+'</span><span class="muted">'+s.date+' · '+s.question_count+' 题</span></div>'});
+ $('#view').innerHTML=h||'<p class="muted">暂无待考</p>';}
+function showLedger(){var h='<h2>顽固错点销账战</h2>';
+ DB.boss_errors.forEach(function(b){h+='<div class="card"><h3>'+esc(b.topic)+'</h3><div class="bar"><i style="width:'+(b.streak/b.target*100)+'%"></i></div><p class="muted">'+b.streak+' / '+b.target+' 连对'+(b.streak>=b.target?' ✅ 已销账':'')+'</p></div>'});
+ h+='<h2>英语欠账词（'+DB.vocab_debt.length+'）</h2><div class="card">'+DB.vocab_debt.map(function(w){return '<span class="chip">'+esc(w)+'</span>'}).join('')+'</div>';
+ h+='<h2>回访池</h2><div class="card">'+DB.vocab_revisit.map(function(v){return '<span class="chip">'+esc(v.word)+' '+esc(v.meaning)+'</span>'}).join('')+'</div>';
+ h+='<h2>管理学名解高频池</h2><div class="card">已过关 <b>'+DB.mgmt_terms.passed.length+'</b> / '+DB.mgmt_terms.total+'<br><span class="muted">下一轮待抽：'+esc(DB.mgmt_terms.next_up)+'</span>'+(DB.mgmt_terms.passed.length?'<br>'+DB.mgmt_terms.passed.map(function(w){return '<span class="chip">'+esc(w)+'</span>'}).join(''):'')+'</div>';
+ $('#view').innerHTML=h;}
+function showPocket(){if(examMode)return;var h='<h2>口诀口袋</h2>';
+ DB.mnemonics.forEach(function(m){h+='<div class="mn"><span class="tag">'+esc(m.subject)+'</span><b>'+esc(m.title)+'</b><br><b>'+esc(m.abbr)+'</b><br><span class="muted">'+esc(m.scene)+'</span></div>'});
+ h+='<h2>已批卷归档</h2>';
+ if(!DB.graded_sets.length)h+='<p class="muted">暂无已批卷题套</p>';
+ DB.graded_sets.forEach(function(s){h+='<div class="card" onclick="openSet(\''+s.set_id+'\',true)"><h3>'+esc(s.title)+'</h3><span class="muted">'+s.date+'</span></div>'});
+ $('#view').innerHTML=h;}
+function draftKey(){return 'draft_'+curSet.set_id}
+function saveDraft(){var d={};document.querySelectorAll('[data-ans]').forEach(function(el){d[el.dataset.ans]=el.value});
+ d.__order=orderSel;d.__fuzzy=fuzzy;localStorage.setItem(draftKey(),JSON.stringify(d));}
+function loadDraft(){try{return JSON.parse(localStorage.getItem(draftKey())||'{}')}catch(e){return{}}}
+function openSet(id,graded){fetchJSON('data/sets/'+id+'.json').then(function(s){curSet=s;renderSet(graded)}).catch(function(){
+ $('#view').innerHTML='<div class="card"><h3>题库同步中，稍等几秒</h3><p class="muted">文件可能还在发布中</p><button onclick="openSet(\''+id+'\')">立即重试</button></div>';});}
+function renderSet(graded){var s=curSet,d=loadDraft();fuzzy=d.__fuzzy||{};orderSel=d.__order||{};
+ var h='<button class="ghost" onclick="showPending()">← 返回待考</button><h2>'+esc(s.title)+'</h2><p class="muted">'+s.date+' · '+s.set_id+'</p>';
+ if(!s.questions||!s.questions.length){h+='<div class="card">这套旧账原题待完整档案补齐，先记着，不用答。</div>';$('#view').innerHTML=h;return}
+ h+='<div id="study">';
+ (s.study.vocab||[]).forEach(function(v){h+='<div class="card word" onclick="this.classList.toggle(\'open\')"><button class="fuzzy'+(fuzzy[v.word]?' on':'')+'" onclick="event.stopPropagation();toggleFuzzy(\''+v.word+'\',this)">模糊</button><h3>'+esc(v.word)+' <span class="muted">'+esc(v.phonetic)+'</span></h3>'+esc(v.mnemonic)+'<div class="sent">'+esc(v.sentence)+'</div></div>'});
+ (s.study.lecture_blocks||[]).forEach(function(b){h+='<div class="card"><h3>'+esc(b.heading)+'</h3><p>'+bold(b.body)+'</p>'+(b.mnemonic?'<div class="mn"><b>'+esc(b.mnemonic)+'</b></div>':'')+'</div>'});
+ if(!graded)h+='<button onclick="startExam()">看完了，锁定资料 → 进入裸考</button>';
+ h+='</div><div id="exam" class="'+(graded?'':'hidden')+'">';
+ s.questions.forEach(function(q,i){h+='<div class="q"><p>'+(i+1)+'. ['+esc(q.category)+'] '+esc(q.prompt)+'</p>';
+  if(q.kind==='vocab_quiz')q.items.forEach(function(w,j){h+='<label>'+esc(w)+'<input data-ans="'+q.id+'_'+j+'" value="'+esc(d[q.id+'_'+j]||'')+'" placeholder="中文释义"></label>'});
+  else if(q.kind==='order'){h+='<div id="ord_'+q.id+'">'+q.options.map(function(o){var n=(orderSel[q.id]||[]).indexOf(o);return '<button class="opt'+(n>=0?' sel':'')+'" onclick="pickOrder(\''+q.id+'\',\''+esc(o)+'\')">'+(n>=0?(n+1)+'. ':'')+esc(o)+'</button>'}).join('')+'</div><button class="ghost" onclick="resetOrder(\''+q.id+'\')">重排</button>'}
+  else if(q.kind==='choice')q.options.forEach(function(o,j){h+='<button class="opt'+(d[q.id]===o?' sel':'')+'" onclick="pickChoice(\''+q.id+'\',this)">'+esc(o)+'</button>'});
+  else if(q.kind==='calc')h+='<input data-ans="'+q.id+'_f" value="'+esc(d[q.id+'_f']||'')+'" placeholder="公式/过程"><input data-ans="'+q.id+'_v" value="'+esc(d[q.id+'_v']||'')+'" placeholder="数值结果">';
+  else h+='<textarea rows="4" data-ans="'+q.id+'" placeholder="'+(q.kind==='term'?'写定义 + 1~2 个要点':'作答')+'">'+esc(d[q.id]||'')+'</textarea>';
+  if(graded&&q.std_answer)h+='<div class="mn">标准答案：'+bold(q.std_answer)+(q.comment?'<br>点评：'+bold(q.comment):'')+'</div>';
+  h+='</div>'});
+ if(!graded)h+='<button onclick="submitPaper()">一键复制答卷 → 去微信发给 Muse</button><div id="copyBox"></div>';
+ if(graded&&s.grading)h+='<div class="card">'+bold(s.grading.overall_comment||'')+'</div>';
+ h+='</div>';$('#view').innerHTML=h;
+ document.querySelectorAll('[data-ans]').forEach(function(el){el.addEventListener('input',saveDraft)});}
+function toggleFuzzy(w,btn){fuzzy[w]=!fuzzy[w];btn.classList.toggle('on',!!fuzzy[w]);saveDraft()}
+function startExam(){examMode=true;$('#study').classList.add('hidden');$('#exam').classList.remove('hidden');$('#tabPocket').disabled=true;window.scrollTo(0,0)}
+function pickOrder(qid,o){orderSel[qid]=orderSel[qid]||[];var i=orderSel[qid].indexOf(o);if(i>=0)orderSel[qid].splice(i,1);else orderSel[qid].push(o);saveDraft();renderSetKeep()}
+function resetOrder(qid){orderSel[qid]=[];saveDraft();renderSetKeep()}
+function renderSetKeep(){var st=examMode;renderSet(false);if(st)startExam()}
+function pickChoice(qid,btn){btn.parentNode.querySelectorAll('.opt').forEach(function(b){b.classList.remove('sel')});btn.classList.add('sel');
+ var d=loadDraft();d[qid]=btn.textContent;localStorage.setItem(draftKey(),JSON.stringify(d));}
+function answerOf(q){var d=loadDraft();
+ if(q.kind==='vocab_quiz')return q.items.map(function(w,j){return w+'='+(d[q.id+'_'+j]||'')}).join('；');
+ if(q.kind==='order')return (orderSel[q.id]||[]).join(' → ');
+ if(q.kind==='calc')return (d[q.id+'_f']||'')+' ｜ 结果：'+(d[q.id+'_v']||'');
+ return d[q.id]||'';}
+function submitPaper(){saveDraft();var s=curSet,lines=['【交卷｜'+s.set_id+'｜'+s.title+'】'];
+ s.questions.forEach(function(q,i){lines.push((i+1)+'. ['+q.prompt.slice(0,25)+'...]');lines.push('答：'+answerOf(q))});
+ var fz=Object.keys(fuzzy).filter(function(w){return fuzzy[w]});
+ lines.push('【本轮标记模糊词】：'+(fz.length?fz.join(', '):'无'));
+ var text=lines.join('\n');
+ function fallback(){$('#copyBox').innerHTML='<p class="muted">自动复制受限，请长按全选复制：</p><textarea rows="12" onclick="this.select()">'+esc(text)+'</textarea>'}
+ if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(text).then(function(){$('#copyBox').innerHTML='<p>✅ 已复制，去微信粘贴发给 Muse</p>'}).catch(fallback);else fallback();}
+document.querySelectorAll('nav button').forEach(function(b){b.onclick=function(){if(examMode&&b.dataset.tab==='pocket')return;
+ document.querySelectorAll('nav button').forEach(function(x){x.classList.remove('on')});b.classList.add('on');
+ if(b.dataset.tab==='pending')showPending();else if(b.dataset.tab==='ledger')showLedger();else showPocket();}});
+fetchJSON('data/dashboard.json').then(function(db){DB=db;countdown();
+ var set=new URLSearchParams(location.search).get('set');
+ if(set)openSet(set);else showPending();
+}).catch(function(){$('#view').innerHTML='<div class="card"><h3>题库同步中，稍等几秒</h3><button onclick="location.reload()">立即重试</button></div>'});
+</script></body></html>
