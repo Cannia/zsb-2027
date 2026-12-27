@@ -1,13 +1,172 @@
 {
- "set_id": "2026-12-26_lec10",
- "title": "第10讲·风险管理",
- "date": "2026-12-26",
- "status": "pending",
- "study": {
-  "vocab": [],
-  "lecture_blocks": []
- },
- "questions": [],
- "grading": null,
- "note": "待完整档案补原题"
+  "set_id": "2026-12-26_lec10",
+  "title": "第10讲·工程项目风险管理",
+  "date": "2026-12-25",
+  "status": "pending",
+  "study": {
+    "vocab": [
+      {
+        "word": "wide",
+        "phonetic": "/waɪd/",
+        "mnemonic": "简单词",
+        "sentence": "a wide road 宽阔的路"
+      },
+      {
+        "word": "wild",
+        "phonetic": "/waɪld/",
+        "mnemonic": "联想：野地 field 少个 fe→野生",
+        "sentence": "wild animals 野生动物"
+      },
+      {
+        "word": "willing",
+        "phonetic": "/ˈwɪlɪŋ/",
+        "mnemonic": "will（意志）+-ing→有意愿的",
+        "sentence": "be willing to do 愿意做"
+      },
+      {
+        "word": "wine",
+        "phonetic": "/waɪn/",
+        "mnemonic": "联想：谐音“我的”→我的酒→葡萄酒",
+        "sentence": "a glass of wine 一杯酒"
+      },
+      {
+        "word": "wing",
+        "phonetic": "/wɪŋ/",
+        "mnemonic": "简单词",
+        "sentence": "the wing of a bird 鸟的翅膀"
+      },
+      {
+        "word": "winter",
+        "phonetic": "/ˈwɪntə(r)/",
+        "mnemonic": "简单词",
+        "sentence": "in winter 在冬天"
+      },
+      {
+        "word": "wipe",
+        "phonetic": "/waɪp/",
+        "mnemonic": "联想：谐音“外噗”→擦掉灰噗噗响→擦",
+        "sentence": "wipe the table 擦桌子"
+      },
+      {
+        "word": "wisdom",
+        "phonetic": "/ˈwɪzdəm/",
+        "mnemonic": "wis（=wise 聪明）+-dom（名词后缀）→智慧",
+        "sentence": "a man of wisdom 有智慧的人"
+      },
+      {
+        "word": "wish",
+        "phonetic": "/wɪʃ/",
+        "mnemonic": "简单词",
+        "sentence": "wish you luck 祝你好运"
+      },
+      {
+        "word": "within",
+        "phonetic": "/wɪˈðɪn/",
+        "mnemonic": "with+in→在…之内",
+        "sentence": "within three days 三天之内"
+      }
+    ],
+    "lecture_blocks": [
+      {
+        "heading": "工程项目风险管理",
+        "body": "出处：丁士昭《工程项目管理（第二版）》。风险管理四步口诀**“识评应监”**，画面是保安巡逻：识（识别）→评（评估）→应（应对）→监（监控）。应对四策略**“避转减留”**：避（规避，绕道走）、转（转移，买保险/分包甩给别人）、减（减轻，自己降概率降损失）、留（自留，自己扛）。",
+        "mnemonic": "识评应监 / 避转减留"
+      },
+      {
+        "heading": "易混考点",
+        "body": "**转移 vs 减轻**：转移是甩给别人（保险、分包），减轻是自己降（拴绳）。**风险随项目推进递减**：前期不确定性最大，越往后越明朗。",
+        "mnemonic": "转移甩别人，减轻自己降"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "kind": "choice",
+      "category": "新题·单选【依据】工管·风险管理·单选",
+      "prompt": "风险管理的正确过程是（ ）",
+      "options": [
+        "A. 应对→识别→评估→监控",
+        "B. 识别→评估→应对→监控",
+        "C. 评估→识别→监控→应对",
+        "D. 识别→应对→评估→监控"
+      ]
+    },
+    {
+      "id": "q2",
+      "kind": "choice",
+      "category": "新题·单选【依据】工管·风险管理·单选",
+      "prompt": "给工程买保险属于风险应对策略中的（ ）",
+      "options": [
+        "A. 转移",
+        "B. 减轻",
+        "C. 规避",
+        "D. 自留"
+      ]
+    },
+    {
+      "id": "q3",
+      "kind": "choice",
+      "category": "新题·判断【依据】工管·风险管理·判断",
+      "prompt": "判断题：随着项目不断推进，风险的不确定性逐渐减小。",
+      "options": [
+        "对",
+        "错"
+      ]
+    },
+    {
+      "id": "q4",
+      "kind": "short",
+      "category": "新题·简答【依据】工管·风险管理·问答",
+      "prompt": "简答：风险应对的四种策略是什么？（写出 2 个就算过）"
+    },
+    {
+      "id": "q5",
+      "kind": "choice",
+      "category": "新题·单选【依据】工管·风险管理·单选",
+      "prompt": "采取措施降低风险发生的概率和损失程度，属于（ ）",
+      "options": [
+        "A. 转移",
+        "B. 减轻",
+        "C. 规避",
+        "D. 自留"
+      ]
+    },
+    {
+      "id": "q6",
+      "kind": "short",
+      "category": "复习·简答【依据】工管·组织·问答",
+      "prompt": "三重角色·重新计数第 3 晚——销账战（简答题）：项目经理在项目中扮演哪三种角色？"
+    },
+    {
+      "id": "q7",
+      "kind": "short",
+      "category": "复习·简答【依据】工管·概论·问答",
+      "prompt": "三大目标回访：项目管理的三大目标是什么？"
+    },
+    {
+      "id": "q8",
+      "kind": "vocab_quiz",
+      "category": "英语抽考",
+      "prompt": "今晚抽考 5 个：写出中文释义",
+      "items": [
+        "wild",
+        "winter",
+        "wisdom",
+        "wish",
+        "within"
+      ]
+    },
+    {
+      "id": "q9",
+      "kind": "vocab_quiz",
+      "category": "复习·英语清账",
+      "prompt": "顺手清账：说出意思就行",
+      "items": [
+        "permit",
+        "persuade"
+      ]
+    }
+  ],
+  "grading": null
 }

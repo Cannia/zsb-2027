@@ -1,13 +1,164 @@
 {
- "set_id": "2026-12-26_ev",
- "title": "计算题专项·挣值法",
- "date": "2026-12-26",
- "status": "pending",
- "study": {
-  "vocab": [],
-  "lecture_blocks": []
- },
- "questions": [],
- "grading": null,
- "note": "待完整档案补原题"
+  "set_id": "2026-12-26_ev",
+  "title": "计算题专项第一课·挣值法",
+  "date": "2026-12-26",
+  "status": "pending",
+  "study": {
+    "vocab": [
+      {
+        "word": "wonder",
+        "phonetic": "/ˈwʌndə(r)/",
+        "mnemonic": "联想：谐音“玩的”→玩的都想弄明白→想知道",
+        "sentence": "I wonder why 我想知道为什么"
+      },
+      {
+        "word": "wood",
+        "phonetic": "/wʊd/",
+        "mnemonic": "简单词",
+        "sentence": "a piece of wood 一块木头"
+      },
+      {
+        "word": "word",
+        "phonetic": "/wɜːd/",
+        "mnemonic": "简单词",
+        "sentence": "in a word 简而言之"
+      },
+      {
+        "word": "work",
+        "phonetic": "/wɜːk/",
+        "mnemonic": "简单词",
+        "sentence": "it works 它管用"
+      },
+      {
+        "word": "world",
+        "phonetic": "/wɜːld/",
+        "mnemonic": "简单词",
+        "sentence": "around the world 全世界"
+      },
+      {
+        "word": "worry",
+        "phonetic": "/ˈwʌri/",
+        "mnemonic": "联想：谐音“挖蕊”→心里挖出根刺→担心",
+        "sentence": "don't worry 别担心"
+      },
+      {
+        "word": "worth",
+        "phonetic": "/wɜːθ/",
+        "mnemonic": "联想：谐音“沃斯”→沃土值钱→值得",
+        "sentence": "be worth doing 值得做"
+      },
+      {
+        "word": "would",
+        "phonetic": "/wʊd/",
+        "mnemonic": "will 的过去式，字母 o 变 ou",
+        "sentence": "would like to 想要"
+      },
+      {
+        "word": "wound",
+        "phonetic": "/wuːnd/",
+        "mnemonic": "联想：谐音“捂的”→伤口要捂着→伤口",
+        "sentence": "a knife wound 刀伤"
+      },
+      {
+        "word": "write",
+        "phonetic": "/raɪt/",
+        "mnemonic": "简单词，w 不发音",
+        "sentence": "write down 写下来"
+      }
+    ],
+    "lecture_blocks": [
+      {
+        "heading": "挣值法（EVM）",
+        "body": "出处：丁士昭版成本管理部分。用“干完的活值多少钱”当标尺，同时量钱和进度。三参数：**PV 计划价值、EV 挣值（实际完成工作的预算费用）、AC 实际费用**。四指标：`CV=EV−AC`、`SV=EV−PV`、`CPI=EV÷AC`、`SPI=EV÷PV`。",
+        "mnemonic": "EV 永远当被减数/分子：减 AC 管钱，减 PV 管进度"
+      },
+      {
+        "heading": "易混考点",
+        "body": "CV 和 SV 都以 EV 开头，减数搞反全错；**CPI>1 是省钱**不是超支；SV>0 超前、SV<0 落后。",
+        "mnemonic": "CPI>1 省钱，SPI>1 提前"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "kind": "choice",
+      "category": "新题·单选【依据】工管·成本管理·单选",
+      "prompt": "挣值法中，“实际完成工作量的预算费用”称为（ ）",
+      "options": [
+        "A. PV",
+        "B. EV",
+        "C. AC",
+        "D. CV"
+      ]
+    },
+    {
+      "id": "q2",
+      "kind": "short",
+      "category": "新题·简答【依据】工管·成本管理·问答",
+      "prompt": "成本偏差 CV 的计算公式是？（写公式即可）"
+    },
+    {
+      "id": "q3",
+      "kind": "choice",
+      "category": "新题·单选【依据】工管·成本管理·单选",
+      "prompt": "若 SV < 0，说明项目进度（ ）？",
+      "options": [
+        "超前",
+        "落后"
+      ]
+    },
+    {
+      "id": "q4",
+      "kind": "choice",
+      "category": "新题·判断【依据】工管·成本管理·判断",
+      "prompt": "判断题：CPI > 1 表示项目成本超支。",
+      "options": [
+        "对",
+        "错"
+      ]
+    },
+    {
+      "id": "q5",
+      "kind": "calc",
+      "category": "新题·计算【依据】工管·成本管理·计算（挣值法）",
+      "prompt": "小计算：某项目 PV=10 万，EV=8 万，AC=9 万，求 CV 并判断成本状况。"
+    },
+    {
+      "id": "q6",
+      "kind": "term",
+      "category": "复习·管理学名解【依据】管理学·控制·名解",
+      "prompt": "真题名解首掺（管理学历年真题高频池第 1 词）：名词解释——同期控制。（写出定义 + 1-2 个要点就算过）"
+    },
+    {
+      "id": "q7",
+      "kind": "short",
+      "category": "复习·简答【依据】工管·组织·问答",
+      "prompt": "三重角色·第 3 晚销账战（简答题）：项目经理在项目中扮演哪三种角色？"
+    },
+    {
+      "id": "q8",
+      "kind": "vocab_quiz",
+      "category": "英语抽考",
+      "prompt": "今晚抽考 5 个：写出中文释义",
+      "items": [
+        "wonder",
+        "worth",
+        "would",
+        "wound",
+        "world"
+      ]
+    },
+    {
+      "id": "q9",
+      "kind": "vocab_quiz",
+      "category": "复习·英语清账",
+      "prompt": "顺手清账：permit、persuade 还开着，说出意思就行",
+      "items": [
+        "permit",
+        "persuade"
+      ]
+    }
+  ],
+  "grading": null
 }

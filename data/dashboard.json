@@ -1,181 +1,181 @@
 {
- "updated_at": "2026-12-27 16:16",
- "milestones": {
-  "prereg_start": "2027-01-12",
-  "pay_deadline": "2027-01-23",
-  "exam_date": "2027-03-27"
- },
- "pending_sets": [
-  {
-   "set_id": "2026-12-27_daily",
-   "title": "第11讲·双代号网络图与关键线路",
-   "date": "2026-12-27",
-   "type": "daily",
-   "question_count": 7,
-   "tag": "今日新套"
+  "updated_at": "2026-12-27 08:42",
+  "milestones": {
+    "prereg_start": "2027-01-12",
+    "pay_deadline": "2027-01-23",
+    "exam_date": "2027-03-27"
   },
-  {
-   "set_id": "2026-12-26_lec9",
-   "title": "第9讲·生产要素管理",
-   "date": "2026-12-26",
-   "type": "lecture",
-   "question_count": 7,
-   "tag": "旧账"
+  "pending_sets": [
+    {
+      "set_id": "2026-12-27_daily",
+      "title": "第11讲·双代号网络图与关键线路",
+      "date": "2026-12-27",
+      "type": "daily",
+      "question_count": 7,
+      "tag": "今日新套"
+    },
+    {
+      "set_id": "2026-12-26_lec9",
+      "title": "第9讲·生产要素管理",
+      "date": "2026-12-24",
+      "type": "lecture",
+      "question_count": 8,
+      "tag": "旧账"
+    },
+    {
+      "set_id": "2026-12-26_lec10",
+      "title": "第10讲·风险管理",
+      "date": "2026-12-25",
+      "type": "lecture",
+      "question_count": 9,
+      "tag": "旧账"
+    },
+    {
+      "set_id": "2026-12-26_ev",
+      "title": "计算题专项·挣值法",
+      "date": "2026-12-26",
+      "type": "special",
+      "question_count": 9,
+      "tag": "计算专项"
+    },
+    {
+      "set_id": "2026-12-26_sum4",
+      "title": "三日总结第4期自测",
+      "date": "2026-12-22",
+      "type": "summary",
+      "question_count": 3,
+      "tag": "自测"
+    },
+    {
+      "set_id": "2026-12-27_sum5",
+      "title": "三日总结第5期自测",
+      "date": "2026-12-25",
+      "type": "summary",
+      "question_count": 3,
+      "tag": "自测"
+    }
+  ],
+  "graded_sets": [],
+  "boss_errors": [
+    {
+      "id": "pm_roles",
+      "topic": "项目经理三重角色（领导者/协调者/决策者）防串位",
+      "streak": 0,
+      "target": 3
+    },
+    {
+      "id": "triple_goal",
+      "topic": "三大目标（质量、进度、成本）",
+      "streak": 0,
+      "target": 3
+    },
+    {
+      "id": "bid_order",
+      "topic": "招投标程序排序",
+      "streak": 0,
+      "target": 3
+    }
+  ],
+  "vocab_debt": [
+    {
+      "word": "permit",
+      "meaning": "允许、许可证",
+      "mnemonic": "per(通过)+mit(送)→放行通过→允许"
+    },
+    {
+      "word": "persuade",
+      "meaning": "说服、劝说",
+      "mnemonic": "per(彻底)+suade(劝)→劝到底→说服"
+    },
+    {
+      "word": "physical",
+      "meaning": "身体的、物理的",
+      "mnemonic": "phys(自然/身体)+ical→身体的"
+    },
+    {
+      "word": "quality",
+      "meaning": "质量、品质",
+      "mnemonic": "qual(性质)+ity→性质好坏→质量"
+    },
+    {
+      "word": "quit",
+      "meaning": "退出、放弃",
+      "mnemonic": "联想：quit=qu(it) 不干了→退出"
+    },
+    {
+      "word": "range",
+      "meaning": "范围、幅度",
+      "mnemonic": "联想：山脉(range)绵延的范围"
+    },
+    {
+      "word": "rate",
+      "meaning": "比率、速度；评价",
+      "mnemonic": "联想：心率(heart rate)→比率/速度"
+    },
+    {
+      "word": "receive",
+      "meaning": "收到、接收",
+      "mnemonic": "re(回)+ceive(拿)→拿回来→收到"
+    }
+  ],
+  "vocab_revisit": [
+    {
+      "word": "tend",
+      "meaning": "倾向、照料",
+      "mnemonic": "tend(伸展)→倾向于；照料"
+    },
+    {
+      "word": "satisfy",
+      "meaning": "满足",
+      "mnemonic": "satis(足够)+fy(使)→使满足"
+    },
+    {
+      "word": "urge",
+      "meaning": "催促",
+      "mnemonic": "联想：urge=urgent(紧急)的近亲→催促"
+    }
+  ],
+  "mgmt_terms": {
+    "total": 45,
+    "passed": [],
+    "next_up": "同期控制"
   },
-  {
-   "set_id": "2026-12-26_lec10",
-   "title": "第10讲·风险管理",
-   "date": "2026-12-26",
-   "type": "lecture",
-   "question_count": 7,
-   "tag": "旧账"
-  },
-  {
-   "set_id": "2026-12-26_ev",
-   "title": "计算题专项·挣值法",
-   "date": "2026-12-26",
-   "type": "special",
-   "question_count": 5,
-   "tag": "计算专项"
-  },
-  {
-   "set_id": "2026-12-26_sum4",
-   "title": "三日总结第4期自测",
-   "date": "2026-12-26",
-   "type": "summary",
-   "question_count": 3,
-   "tag": "自测"
-  },
-  {
-   "set_id": "2026-12-27_sum5",
-   "title": "三日总结第5期自测",
-   "date": "2026-12-27",
-   "type": "summary",
-   "question_count": 3,
-   "tag": "自测"
-  }
- ],
- "graded_sets": [],
- "boss_errors": [
-  {
-   "id": "pm_roles",
-   "topic": "项目经理三重角色（领导者/协调者/决策者）防串位",
-   "streak": 0,
-   "target": 3
-  },
-  {
-   "id": "triple_goal",
-   "topic": "三大目标（质量、进度、成本）",
-   "streak": 0,
-   "target": 3
-  },
-  {
-   "id": "bid_order",
-   "topic": "招投标程序排序",
-   "streak": 0,
-   "target": 3
-  }
- ],
- "vocab_debt": [
-  {
-   "word": "permit",
-   "meaning": "允许、许可证",
-   "mnemonic": "per(通过)+mit(送)→放行通过→允许"
-  },
-  {
-   "word": "persuade",
-   "meaning": "说服、劝说",
-   "mnemonic": "per(彻底)+suade(劝)→劝到底→说服"
-  },
-  {
-   "word": "physical",
-   "meaning": "身体的、物理的",
-   "mnemonic": "phys(自然/身体)+ical→身体的"
-  },
-  {
-   "word": "quality",
-   "meaning": "质量、品质",
-   "mnemonic": "qual(性质)+ity→性质好坏→质量"
-  },
-  {
-   "word": "quit",
-   "meaning": "退出、放弃",
-   "mnemonic": "联想：quit=qu(it) 不干了→退出"
-  },
-  {
-   "word": "range",
-   "meaning": "范围、幅度",
-   "mnemonic": "联想：山脉(range)绵延的范围"
-  },
-  {
-   "word": "rate",
-   "meaning": "比率、速度；评价",
-   "mnemonic": "联想：心率(heart rate)→比率/速度"
-  },
-  {
-   "word": "receive",
-   "meaning": "收到、接收",
-   "mnemonic": "re(回)+ceive(拿)→拿回来→收到"
-  }
- ],
- "vocab_revisit": [
-  {
-   "word": "tend",
-   "meaning": "倾向、照料",
-   "mnemonic": "tend(伸展)→倾向于；照料"
-  },
-  {
-   "word": "satisfy",
-   "meaning": "满足",
-   "mnemonic": "satis(足够)+fy(使)→使满足"
-  },
-  {
-   "word": "urge",
-   "meaning": "催促",
-   "mnemonic": "联想：urge=urgent(紧急)的近亲→催促"
-  }
- ],
- "mgmt_terms": {
-  "total": 45,
-  "passed": [],
-  "next_up": "同期控制"
- },
- "mnemonics": [
-  {
-   "subject": "工程项目管理",
-   "title": "风险管理四步&四对策",
-   "abbr": "识评应监 / 避转减留",
-   "scene": "先识别评估，再应对监控；扛不住回避或转移，能扛减轻或自留"
-  },
-  {
-   "subject": "工程项目管理",
-   "title": "挣值法防串位",
-   "abbr": "EV永远当被减数/分子",
-   "scene": "CV=EV-AC，SV=EV-PV，CPI=EV÷AC，SPI=EV÷PV"
-  },
-  {
-   "subject": "工程项目管理",
-   "title": "范围管理五步",
-   "abbr": "规定创确控",
-   "scene": "规划范围→定义范围→创建WBS→确认范围→控制范围"
-  },
-  {
-   "subject": "工程项目管理",
-   "title": "三大目标",
-   "abbr": "质量、进度、成本",
-   "scene": "三条腿的凳子，动一条另两条跟着晃"
-  },
-  {
-   "subject": "工程项目管理",
-   "title": "项目经理三重角色",
-   "abbr": "领导者/协调者/决策者",
-   "scene": "带队的人、穿针引线的人、拍板的人——不是领导职能四项"
-  },
-  {
-   "subject": "工程项目管理",
-   "title": "双代号网络图",
-   "abbr": "顺推取大、逆推取小、时差最小、命悬一线",
-   "scene": "总时差最小的工作为关键工作（Tp=Tc时TF=0），连成关键线路"
-  }
- ]
+  "mnemonics": [
+    {
+      "subject": "工程项目管理",
+      "title": "风险管理四步&四对策",
+      "abbr": "识评应监 / 避转减留",
+      "scene": "先识别评估，再应对监控；扛不住回避或转移，能扛减轻或自留"
+    },
+    {
+      "subject": "工程项目管理",
+      "title": "挣值法防串位",
+      "abbr": "EV永远当被减数/分子",
+      "scene": "CV=EV-AC，SV=EV-PV，CPI=EV÷AC，SPI=EV÷PV"
+    },
+    {
+      "subject": "工程项目管理",
+      "title": "范围管理五步",
+      "abbr": "规定创确控",
+      "scene": "规划范围→定义范围→创建WBS→确认范围→控制范围"
+    },
+    {
+      "subject": "工程项目管理",
+      "title": "三大目标",
+      "abbr": "质量、进度、成本",
+      "scene": "三条腿的凳子，动一条另两条跟着晃"
+    },
+    {
+      "subject": "工程项目管理",
+      "title": "项目经理三重角色",
+      "abbr": "领导者/协调者/决策者",
+      "scene": "带队的人、穿针引线的人、拍板的人——不是领导职能四项"
+    },
+    {
+      "subject": "工程项目管理",
+      "title": "双代号网络图",
+      "abbr": "顺推取大、逆推取小、时差最小、命悬一线",
+      "scene": "总时差最小的工作为关键工作（Tp=Tc时TF=0），连成关键线路"
+    }
+  ]
 }
