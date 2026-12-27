@@ -145,10 +145,18 @@ function renderSet(graded){var s=curSet;answers=loadDraft();fuzzy=answers.__fuzz
   else h+='<textarea rows="4" data-ans="'+q.id+'" placeholder="'+(q.kind==='term'?'写定义 + 1~2 个要点':'作答')+'">'+esc(answers[q.id]||'')+'</textarea>';
   if(graded&&q.std_answer)h+='<div class="mn">标准答案：'+bold(q.std_answer)+(q.comment?'<br>点评：'+bold(q.comment):'')+'</div>';
   h+='</div>'});
- if(!graded)h+='<button onclick="submitPaper()">一键复制答卷 → 去微信发给 Muse</button><div id="copyBox"></div>';
+ if(!graded)h+='<button onclick="submitPaper()">一键复制答卷 → 去微信发给 Muse</button><button class="ghost" onclick="clearDraft()">清空草稿</button><div id="copyBox"></div>';
  if(graded&&s.grading)h+='<div class="card">'+bold(s.grading.overall_comment||'')+'</div>';
  h+='</div>';$('#view').innerHTML=h;window.scrollTo(0,0);
  document.querySelectorAll('[data-ans]').forEach(function(el){el.addEventListener('input',function(){answers[el.dataset.ans]=el.value;saveDraft()})});}
+function clearDraft(){if(!confirm('清空本套全部草稿作答？'))return;
+ try{localStorage.removeItem(draftKey())}catch(e){}
+ answers={};orderSel={};fuzzy={};
+ document.querySelectorAll('[data-ans]').forEach(function(el){el.value=''});
+ document.querySelectorAll('#exam .opt.sel').forEach(function(b){b.classList.remove('sel')});
+ document.querySelectorAll('#exam .num').forEach(function(n){n.textContent=''});
+ document.querySelectorAll('.fuzzy.on').forEach(function(b){b.classList.remove('on')});
+ var cb=$('#copyBox');if(cb)cb.innerHTML='';}
 function toggleFuzzy(w,btn){fuzzy[w]=!fuzzy[w];btn.classList.toggle('on',!!fuzzy[w]);saveDraft()}
 function startExam(){examMode=true;$('#study').classList.add('hidden');$('#exam').classList.remove('hidden');
  $('#tabbar').style.display='none';document.body.classList.add('exam');window.scrollTo(0,0)}
