@@ -1,6 +1,6 @@
 {
  "set_id": "2026-12-27_daily",
- "title": "今日送题·双代号网络图",
+ "title": "第11讲·双代号网络图与关键线路",
  "date": "2026-12-27",
  "status": "pending",
  "study": {
@@ -9,68 +9,78 @@
     "word": "factor",
     "phonetic": "/ˈfæktər/",
     "mnemonic": "fact(做)+or→起作用的东西→因素",
-    "sentence": "Cost is a key factor."
+    "sentence": "Cost is a key factor in the decision."
    },
    {
     "word": "gather",
     "phonetic": "/ˈɡæðər/",
-    "mnemonic": "gath(聚)+er→聚到一起→收集",
-    "sentence": "Gather your notes before class."
+    "mnemonic": "gath(聚)+er→聚到一起→收集、聚集",
+    "sentence": "Gather your notes before the exam."
    },
    {
     "word": "habit",
     "phonetic": "/ˈhæbɪt/",
     "mnemonic": "hab(有)+it→一直有的→习惯",
-    "sentence": "Reading is a good habit."
+    "sentence": "Reading every day is a good habit."
    },
    {
     "word": "feature",
     "phonetic": "/ˈfiːtʃər/",
     "mnemonic": "feat(做)+ure→做出来的样子→特征",
-    "sentence": "This phone has a new feature."
+    "sentence": "This phone has a useful new feature."
    },
    {
     "word": "general",
     "phonetic": "/ˈdʒenrəl/",
-    "mnemonic": "gener(种类)+al→各类的→一般的",
-    "sentence": "In general, prices rose."
+    "mnemonic": "gener(种类)+al→各类的→一般的、总体的",
+    "sentence": "In general, prices have risen."
    },
    {
     "word": "happen",
     "phonetic": "/ˈhæpən/",
-    "mnemonic": "hap(运气)+en→碰上→发生",
-    "sentence": "What happened yesterday?"
+    "mnemonic": "hap(运气)+en→碰上运气→发生",
+    "sentence": "What happened at the meeting?"
    },
    {
     "word": "focus",
     "phonetic": "/ˈfəʊkəs/",
-    "mnemonic": "foc(火)+us→火的中心→焦点",
+    "mnemonic": "foc(火)+us→火的中心→焦点、集中",
     "sentence": "Focus on the key points."
    },
    {
     "word": "goal",
     "phonetic": "/ɡəʊl/",
-    "mnemonic": "g(走)+oal→要走到的终点→目标",
-    "sentence": "Set a clear goal."
+    "mnemonic": "联想：球门(goal)→要攻进的终点→目标",
+    "sentence": "Set a clear goal for this month."
    },
    {
     "word": "handle",
     "phonetic": "/ˈhændl/",
-    "mnemonic": "hand(手)+le→上手拿→处理",
+    "mnemonic": "hand(手)+le→上手拿→处理、应对",
     "sentence": "Handle the problem calmly."
    },
    {
-    "word": "former",
-    "phonetic": "/ˈfɔːmər/",
-    "mnemonic": "form(形)+er→先前的形状→从前的",
-    "sentence": "The former manager left."
+    "word": "finance",
+    "phonetic": "/ˈfaɪnæns/",
+    "mnemonic": "fin(结束/结算)+ance→结算钱财→财务、金融",
+    "sentence": "He works in finance."
    }
   ],
   "lecture_blocks": [
    {
-    "heading": "双代号网络图与关键线路",
-    "body": "箭线表**工作**、节点表**事件**。**顺推**最早时间 ES=max紧前EF，EF=ES+持续时间；**逆推**最迟时间 LF=min紧后LS，LS=LF−持续时间。**总时差 TF=LS−ES**，TF=0为**关键工作**，连成**关键线路**决定总工期。禁忌：无循环回路、无双向箭头、节点编号不重复。虚工作只表逻辑，持续时间为0。",
+    "heading": "双代号网络图是什么",
+    "body": "双代号网络图用**箭线表示工作**、**节点表示事件**，箭尾节点是工作的开始、箭头节点是结束。两个节点之间只能有一条箭线，节点编号**由小到大、不得重复**。**虚工作**只表示逻辑关系，持续时间为0、不消耗资源，用虚箭线表示——这是选择题最爱考的点。绘图三禁忌：**不许出现循环回路、不许有双向箭头或无箭头连线、不许出现没有箭头节点的箭线**。",
+    "mnemonic": ""
+   },
+   {
+    "heading": "时间参数怎么算",
+    "body": "算工期分两步。**顺推**算最早时间：某工作的最早开始 ES 等于其所有紧前工作最早完成 EF 的**最大值**，EF=ES+持续时间。**逆推**算最迟时间：最迟完成 LF 等于其所有紧后工作最迟开始 LS 的**最小值**，LS=LF−持续时间。总工期就是终点节点的最早完成时间。**总时差 TF=LS−ES**（也等于 LF−EF），表示这项工作最多能拖多久而不影响总工期。",
     "mnemonic": "顺推取大、逆推取小、时差为零、命悬一线"
+   },
+   {
+    "heading": "关键线路与考点",
+    "body": "**TF=0 的工作叫关键工作**，由关键工作连成的线路就是**关键线路**，它决定总工期：关键工作拖延一天，总工期就拖延一天；非关键工作在总时差范围内拖延不影响工期。关键线路可能**不止一条**，线路上总持续时间最长的那条就是关键线路。计算题套路：先顺推、再逆推、算 TF、挑 TF=0 连线。注意**自由时差**只影响紧后工作的最早开始，不影响总工期，别和总时差混。",
+    "mnemonic": "时差为零、命悬一线——关键线路像命线，动它工期就动"
    }
   ]
  },
@@ -78,7 +88,7 @@
   {
    "id": "q1",
    "kind": "vocab_quiz",
-   "category": "英语抽考（前缀已打散）",
+   "category": "英语抽考（前缀已打散）【依据】英语·词汇",
    "prompt": "写出下列5个词的中文释义",
    "items": [
     "quit",
@@ -90,8 +100,20 @@
   },
   {
    "id": "q2",
+   "kind": "choice",
+   "category": "新题【依据】工管·进度管理·单选·待官方大纲",
+   "prompt": "双代号网络图中，虚工作的作用是（ ）",
+   "options": [
+    "消耗资源",
+    "表示逻辑关系",
+    "缩短工期",
+    "代替关键工作"
+   ]
+  },
+  {
+   "id": "q3",
    "kind": "order",
-   "category": "复习题·薄弱点",
+   "category": "复习题·薄弱点【依据】工管·范围管理·排序·待官方大纲",
    "prompt": "请按正确顺序点击排列范围管理五步：",
    "options": [
     "控制范围",
@@ -102,28 +124,34 @@
    ]
   },
   {
-   "id": "q3",
-   "kind": "choice",
-   "category": "工管·进度管理【依据】丁士昭进度章·单选（待官方大纲）",
-   "prompt": "双代号网络图中虚工作的作用是",
-   "options": [
-    "消耗资源",
-    "表示逻辑关系",
-    "缩短工期",
-    "代替关键工作"
-   ]
-  },
-  {
    "id": "q4",
    "kind": "calc",
-   "category": "工管·成本管理【依据】丁士昭成本章·计算（挣值法）",
-   "prompt": "EV=200万、AC=220万、PV=170万，求CV、SV、CPI、SPI并判断"
+   "category": "新题【依据】工管·成本管理·计算（挣值法）·待官方大纲",
+   "prompt": "某项目 EV=200万、AC=220万、PV=170万，求 CV、SV、CPI、SPI 并判断超支/提前。"
   },
   {
    "id": "q5",
    "kind": "term",
-   "category": "管理学真题名解【依据】管理学·控制·名解",
+   "category": "复习题【依据】管理学·控制·名解（真题高频池）",
    "prompt": "名词解释：同期控制"
+  },
+  {
+   "id": "q6",
+   "kind": "choice",
+   "category": "新题【依据】工管·招投标与合同·单选·待官方大纲",
+   "prompt": "招标人对已发出的招标文件进行澄清或修改，应在投标截止时间至少（ ）日前通知所有投标人",
+   "options": [
+    "5",
+    "10",
+    "15",
+    "20"
+   ]
+  },
+  {
+   "id": "q7",
+   "kind": "short",
+   "category": "复习题·销账战【依据】工管·组织·简答·待官方大纲",
+   "prompt": "项目经理在项目组织中的三重角色是什么？（注意与领导职能四项区分）"
   }
  ],
  "grading": null

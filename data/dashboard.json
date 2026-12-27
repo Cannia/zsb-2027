@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27 15:40",
+ "updated_at": "2026-12-27 16:16",
  "milestones": {
   "prereg_start": "2027-01-12",
   "pay_deadline": "2027-01-23",
@@ -8,7 +8,7 @@
  "pending_sets": [
   {
    "set_id": "2026-12-27_daily",
-   "title": "今日送题·双代号网络图",
+   "title": "第11讲·双代号网络图与关键线路",
    "date": "2026-12-27",
    "type": "daily",
    "question_count": 7,
