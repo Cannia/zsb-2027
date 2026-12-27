@@ -62,6 +62,7 @@ details.copyview summary{color:#5ec8e6;font-size:14px;cursor:pointer;padding:6px
 details.copyview pre{white-space:pre-wrap;background:#0f141c;border:1px solid #2b3544;border-radius:8px;padding:12px;font-size:13.5px;line-height:1.6}
 .ok{color:#3ddc97;font-weight:700}
 .pos{font-size:12px;color:#7dd3fc;border:1px solid #155e75;border-radius:6px;padding:1px 6px;vertical-align:middle}
+.diagram svg{width:100%;height:auto}.mindmap{white-space:pre-wrap;font-size:13px;line-height:1.9;background:rgba(255,255,255,.04);border-radius:10px;padding:10px 12px;overflow-x:auto}
 </style></head><body>
 <header>
  <div class="statusbar" id="statusbar"><span id="cd1">—</span><span class="dot">·</span><span id="cd2">—</span></div>
@@ -134,7 +135,7 @@ function renderSet(graded){var s=curSet;answers=loadDraft();fuzzy=answers.__fuzz
  if(s.study.vocab&&s.study.vocab.length)h+='<div class="sec">今日 '+s.study.vocab.length+' 词</div>';
  (s.study.vocab||[]).forEach(function(v){var ms=v.meanings||(v.pos?[{pos:v.pos,cn:v.meaning||''}]:[]);h+='<div class="card word" onclick="this.classList.toggle(\'open\')"><button class="fuzzy'+(fuzzy[v.word]?' on':'')+'" onclick="event.stopPropagation();toggleFuzzy(\''+v.word+'\',this)">模糊</button><div class="row"><div class="left"><h3>'+esc(v.word)+' <span class="muted">'+esc(v.phonetic)+'</span></h3>'+esc(v.mnemonic)+'</div>'+(ms.length?'<div class="meanings">'+ms.map(function(m){return '<div><span class="p">'+esc(m.pos)+'</span>'+esc(m.cn)+'</div>'}).join('')+'</div>':'')+'</div><div class="sent">'+esc(v.sentence)+(v.sentence_cn?'<br><span class="muted">'+esc(v.sentence_cn)+'</span>':'')+'</div><span class="more">例句 ▾</span></div>'});
  if(s.study.lecture_blocks&&s.study.lecture_blocks.length)h+='<div class="sec">核心考点精讲</div>';
- (s.study.lecture_blocks||[]).forEach(function(b){h+='<div class="card"><h3>'+esc(b.heading)+'</h3><p class="lecture">'+bold(b.body)+'</p>'+(b.mnemonic?'<div class="mn"><b>'+esc(b.mnemonic)+'</b></div>':'')+'</div>'});
+ (s.study.lecture_blocks||[]).forEach(function(b){h+='<div class="card"><h3>'+esc(b.heading)+'</h3><p class="lecture">'+bold(b.body)+'</p>'+(b.svg?'<div class="diagram">'+b.svg+'</div>':'')+(b.mindmap?'<pre class="mindmap">'+esc(b.mindmap)+'</pre>':'')+(b.mnemonic?'<div class="mn"><b>'+esc(b.mnemonic)+'</b></div>':'')+'</div>'});
  if(!graded)h+='<button onclick="startExam()">看完了，锁定资料 → 进入裸考</button>';
  h+='</div><div id="exam" class="'+(graded?'':'hidden')+'">';
  s.questions.forEach(function(q,i){h+='<div class="q"><span class="qlabel">'+esc(qLabel(q))+'</span><p class="prompt">'+(i+1)+'. '+esc(cleanPrompt(q.prompt))+'</p>';

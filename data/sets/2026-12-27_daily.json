@@ -170,13 +170,20 @@
    },
    {
     "heading": "时间参数怎么算",
-    "body": "算工期分两步。**顺推**算最早时间：某工作的最早开始 ES 等于其所有紧前工作最早完成 EF 的**最大值**，`EF=ES+持续时间`。**逆推**算最迟时间：最迟完成 LF 等于其所有紧后工作最迟开始 LS 的**最小值**，`LS=LF−持续时间`。总工期就是终点节点的最早完成时间。**总时差 `TF=LS−ES`**（也等于 LF−EF），表示这项工作最多能拖多久而不影响总工期。",
-    "mnemonic": "顺推取大、逆推取小、时差最小、命悬一线"
+    "body": "先认词：**紧前工作**=紧挨着排在前面、必须先做完才能开工的工序（如刷墙前的刮腻子）；**紧后工作**=等它做完才能开工的下一道。缩写拆词：**ES**=Early Start 最早开始、**EF**=Early Finish 最早完成、**LS**=Late Start 最迟开始、**LF**=Late Finish 最迟完成、**TF**=Total Float 总时差（能拖多久）、**Tp**=计划工期、**Tc**=计算工期。算时间两步：**顺推**算最早——ES 取所有紧前工作 EF 的**最大值**，`EF=ES+持续时间`；**逆推**算最迟——LF 取所有紧后工作 LS 的**最小值**，`LS=LF−持续时间`。**总工期 Tc = 关键线路（最长那条路）上所有工作时长之和**，也等于终点节点的最早完成时间。**总时差 `TF=LS−ES`**，表示最多能拖多久不影响总工期。看下图：A→C→D=3+4+2=9天，B→C→D=2+4+2=8天，取最长，Tc=9天，橙色粗线即关键线路；B 能拖1天（TF=1）。",
+    "mnemonic": "顺推取大、逆推取小、时差最小、命悬一线",
+    "svg": "<svg viewBox=\"0 0 340 150\"><defs><marker id=\"ar\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6\" fill=\"none\" stroke=\"#d8dee9\" stroke-width=\"1.2\"/></marker></defs><circle cx=\"30\" cy=\"40\" r=\"16\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"2\"/><text x=\"30\" y=\"45\" text-anchor=\"middle\" font-size=\"13\" fill=\"#d8dee9\">1</text><circle cx=\"30\" cy=\"110\" r=\"16\" fill=\"none\" stroke=\"#d8dee9\"/><text x=\"30\" y=\"115\" text-anchor=\"middle\" font-size=\"13\" fill=\"#d8dee9\">2</text><circle cx=\"170\" cy=\"75\" r=\"16\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"2\"/><text x=\"170\" y=\"80\" text-anchor=\"middle\" font-size=\"13\" fill=\"#d8dee9\">3</text><circle cx=\"300\" cy=\"75\" r=\"16\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"2\"/><text x=\"300\" y=\"80\" text-anchor=\"middle\" font-size=\"13\" fill=\"#d8dee9\">4</text><line x1=\"46\" y1=\"47\" x2=\"152\" y2=\"68\" stroke=\"#f59e0b\" stroke-width=\"2.5\" marker-end=\"url(#ar)\"/><line x1=\"46\" y1=\"103\" x2=\"152\" y2=\"82\" stroke=\"#d8dee9\" marker-end=\"url(#ar)\"/><line x1=\"186\" y1=\"75\" x2=\"282\" y2=\"75\" stroke=\"#f59e0b\" stroke-width=\"2.5\" marker-end=\"url(#ar)\"/><text x=\"95\" y=\"42\" font-size=\"12\" fill=\"#f59e0b\">A 3天</text><text x=\"95\" y=\"112\" font-size=\"12\" fill=\"#d8dee9\">B 2天</text><text x=\"218\" y=\"62\" font-size=\"12\" fill=\"#f59e0b\">C 4天</text><text x=\"218\" y=\"100\" font-size=\"12\" fill=\"#f59e0b\">D 2天</text></svg>"
    },
    {
     "heading": "关键线路与考点",
     "body": "**总时差最小的工作为关键工作**（当计划工期等于计算工期 `Tp=Tc` 时，TF=0 的工作为关键工作），由关键工作连成的线路就是**关键线路**，它决定总工期：关键工作拖延一天，总工期就拖延一天；非关键工作在总时差范围内拖延不影响工期。关键线路可能**不止一条**，线路上总持续时间最长的那条就是关键线路。计算题套路：先顺推、再逆推、算 TF、挑总时差最小（`Tp=Tc` 时 TF=0）连线。注意**自由时差**只影响紧后工作的最早开始，不影响总工期，别和总时差混。",
     "mnemonic": "时差最小、命悬一线——关键线路像命线，动它工期就动"
+   },
+   {
+    "heading": "本讲思维导图",
+    "body": "",
+    "mnemonic": "",
+    "mindmap": "双代号网络图\n├─ 画法：节点○=事件，箭线→=工作（实线真干活/虚线只表逻辑，虚工作时长0）\n├─ 关系：紧前（先做完）→ 本工作 → 紧后（等它完）\n├─ 算时间：顺推取大定最早 ES/EF，逆推取小定最迟 LS/LF\n├─ 时差：TF总时差=能拖多久不误总工期，FF自由时差=不影响紧后能拖多久\n└─ 关键线路：TF最小的工作串成=最长路，决定 Tc 总工期，拖一天误一天"
    }
   ]
  },
