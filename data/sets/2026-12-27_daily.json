@@ -2,7 +2,7 @@
  "set_id": "2026-12-27_daily",
  "title": "第11讲·双代号网络图与关键线路",
  "date": "2026-12-27",
- "status": "pending",
+ "status": "graded",
  "study": {
   "vocab": [
    {
@@ -200,7 +200,11 @@
     "habit",
     "focus",
     "finance"
-   ]
+   ],
+   "user_answer": "factor=快的；gather=聚集；habit=习惯；focus=集中；finance=金融",
+   "std_answer": "factor=因素；gather=聚集；habit=习惯；focus=集中；finance=金融",
+   "is_correct": false,
+   "comment": "4/5对。factor 是「因素」不是「快」——fact(做)+or，起作用的东西。快是 fast，别串。"
   },
   {
    "id": "q2",
@@ -212,7 +216,11 @@
     "表示逻辑关系",
     "缩短工期",
     "代替关键工作"
-   ]
+   ],
+   "user_answer": "表示逻辑关系",
+   "std_answer": "表示逻辑关系",
+   "is_correct": true,
+   "comment": "对。虚工作时长0、不耗资源，只表逻辑。"
   },
   {
    "id": "q3",
@@ -224,13 +232,21 @@
     "平均值",
     "最大值",
     "任意一个"
-   ]
+   ],
+   "user_answer": "最大值",
+   "std_answer": "最大值",
+   "is_correct": true,
+   "comment": "对。顺推取大：等所有紧前都做完，谁最晚听谁的。"
   },
   {
    "id": "q4",
    "kind": "calc",
    "category": "新题·今晚知识点【依据】工管·进度管理·计算（双代号网络图）·待官方大纲",
-   "prompt": "某网络计划：A持续3天、B持续6天，A与B同时开始；C持续2天，在A完成后开始；D持续4天，在B、C都完成后开始。求计算工期、关键线路，以及A的总时差。"
+   "prompt": "某网络计划：A持续3天、B持续6天，A与B同时开始；C持续2天，在A完成后开始；D持续4天，在B、C都完成后开始。求计算工期、关键线路，以及A的总时差。",
+   "user_answer": "总工期＝tp，关键线路bcd，总时差3天｜结果：总工期＝12",
+   "std_answer": "计算工期Tc=10天，关键线路 B→D，A的总时差TF=1天",
+   "is_correct": false,
+   "comment": "两条路：A→C→D=3+2+4=9天，B→D=6+4=10天，取最长 Tc=10，关键线路只有 B→D（C不在上面）。A最早第0天开始、最迟第1天开始，TF=1天。注意总工期写 Tc 不是 Tp。"
   },
   {
    "id": "q5",
@@ -242,7 +258,11 @@
     "1天",
     "最大值",
     "无法确定"
-   ]
+   ],
+   "user_answer": "0",
+   "std_answer": "0",
+   "is_correct": true,
+   "comment": "对。Tp=Tc 时关键工作 TF=0，一天拖不起。"
   },
   {
    "id": "q6",
@@ -254,14 +274,24 @@
     "处理、应对",
     "发生",
     "收集"
-   ]
+   ],
+   "user_answer": "处理、应对",
+   "std_answer": "处理、应对",
+   "is_correct": true,
+   "comment": "对。handle 作动词=处理，把手是名词义。"
   },
   {
    "id": "q7",
    "kind": "short",
    "category": "新题·今晚知识点【依据】工管·进度管理·简答·待官方大纲",
-   "prompt": "关键工作拖延1天、非关键工作在总时差范围内拖延1天，分别对总工期有什么影响？"
+   "prompt": "关键工作拖延1天、非关键工作在总时差范围内拖延1天，分别对总工期有什么影响？",
+   "user_answer": "（未答）",
+   "std_answer": "关键工作拖1天→总工期拖1天；非关键工作在TF范围内拖1天→总工期不变",
+   "is_correct": false,
+   "comment": "这题空着。记住：关键工作卡着总工期，拖一天误一天；非关键有拖延额度，额度内拖不误事。"
   }
  ],
- "grading": null
+ "grading": {
+  "overall_comment": "7题对4题。双代号概念（虚工作/顺推取大/TF=0）已过关；计算题线路比较错了，明晚掺一道同类复习；factor 记混 fast，进回访池。"
+ }
 }
