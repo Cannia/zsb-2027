@@ -9,61 +9,81 @@
         "word": "wide",
         "phonetic": "/waɪd/",
         "mnemonic": "简单词",
-        "sentence": "a wide road 宽阔的路"
+        "sentence": "a wide road 宽阔的路",
+        "pos": "adj.",
+        "sentence_cn": "宽阔的路"
       },
       {
         "word": "wild",
         "phonetic": "/waɪld/",
         "mnemonic": "联想：野地 field 少个 fe→野生",
-        "sentence": "wild animals 野生动物"
+        "sentence": "wild animals 野生动物",
+        "pos": "adj.",
+        "sentence_cn": "野生动物"
       },
       {
         "word": "willing",
         "phonetic": "/ˈwɪlɪŋ/",
         "mnemonic": "will（意志）+-ing→有意愿的",
-        "sentence": "be willing to do 愿意做"
+        "sentence": "be willing to do 愿意做",
+        "pos": "adj.",
+        "sentence_cn": "愿意做某事"
       },
       {
         "word": "wine",
         "phonetic": "/waɪn/",
         "mnemonic": "联想：谐音“我的”→我的酒→葡萄酒",
-        "sentence": "a glass of wine 一杯酒"
+        "sentence": "a glass of wine 一杯酒",
+        "pos": "n.",
+        "sentence_cn": "一杯酒"
       },
       {
         "word": "wing",
         "phonetic": "/wɪŋ/",
         "mnemonic": "简单词",
-        "sentence": "the wing of a bird 鸟的翅膀"
+        "sentence": "the wing of a bird 鸟的翅膀",
+        "pos": "n.",
+        "sentence_cn": "鸟的翅膀"
       },
       {
         "word": "winter",
         "phonetic": "/ˈwɪntə(r)/",
         "mnemonic": "简单词",
-        "sentence": "in winter 在冬天"
+        "sentence": "in winter 在冬天",
+        "pos": "n.",
+        "sentence_cn": "在冬天"
       },
       {
         "word": "wipe",
         "phonetic": "/waɪp/",
         "mnemonic": "联想：谐音“外噗”→擦掉灰噗噗响→擦",
-        "sentence": "wipe the table 擦桌子"
+        "sentence": "wipe the table 擦桌子",
+        "pos": "v.",
+        "sentence_cn": "擦桌子"
       },
       {
         "word": "wisdom",
         "phonetic": "/ˈwɪzdəm/",
         "mnemonic": "wis（=wise 聪明）+-dom（名词后缀）→智慧",
-        "sentence": "a man of wisdom 有智慧的人"
+        "sentence": "a man of wisdom 有智慧的人",
+        "pos": "n.",
+        "sentence_cn": "有智慧的人"
       },
       {
         "word": "wish",
         "phonetic": "/wɪʃ/",
         "mnemonic": "简单词",
-        "sentence": "wish you luck 祝你好运"
+        "sentence": "wish you luck 祝你好运",
+        "pos": "v./n.",
+        "sentence_cn": "祝你好运"
       },
       {
         "word": "within",
         "phonetic": "/wɪˈðɪn/",
         "mnemonic": "with+in→在…之内",
-        "sentence": "within three days 三天之内"
+        "sentence": "within three days 三天之内",
+        "pos": "prep.",
+        "sentence_cn": "三天之内"
       }
     ],
     "lecture_blocks": [

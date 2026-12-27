@@ -9,61 +9,81 @@
         "word": "wonder",
         "phonetic": "/ˈwʌndə(r)/",
         "mnemonic": "联想：谐音“玩的”→玩的都想弄明白→想知道",
-        "sentence": "I wonder why 我想知道为什么"
+        "sentence": "I wonder why 我想知道为什么",
+        "pos": "v./n.",
+        "sentence_cn": "我想知道为什么"
       },
       {
         "word": "wood",
         "phonetic": "/wʊd/",
         "mnemonic": "简单词",
-        "sentence": "a piece of wood 一块木头"
+        "sentence": "a piece of wood 一块木头",
+        "pos": "n.",
+        "sentence_cn": "一块木头"
       },
       {
         "word": "word",
         "phonetic": "/wɜːd/",
         "mnemonic": "简单词",
-        "sentence": "in a word 简而言之"
+        "sentence": "in a word 简而言之",
+        "pos": "n.",
+        "sentence_cn": "简而言之"
       },
       {
         "word": "work",
         "phonetic": "/wɜːk/",
         "mnemonic": "简单词",
-        "sentence": "it works 它管用"
+        "sentence": "it works 它管用",
+        "pos": "v./n.",
+        "sentence_cn": "它管用"
       },
       {
         "word": "world",
         "phonetic": "/wɜːld/",
         "mnemonic": "简单词",
-        "sentence": "around the world 全世界"
+        "sentence": "around the world 全世界",
+        "pos": "n.",
+        "sentence_cn": "全世界"
       },
       {
         "word": "worry",
         "phonetic": "/ˈwʌri/",
         "mnemonic": "联想：谐音“挖蕊”→心里挖出根刺→担心",
-        "sentence": "don't worry 别担心"
+        "sentence": "don't worry 别担心",
+        "pos": "v./n.",
+        "sentence_cn": "别担心"
       },
       {
         "word": "worth",
         "phonetic": "/wɜːθ/",
         "mnemonic": "联想：谐音“沃斯”→沃土值钱→值得",
-        "sentence": "be worth doing 值得做"
+        "sentence": "be worth doing 值得做",
+        "pos": "adj./n.",
+        "sentence_cn": "值得做"
       },
       {
         "word": "would",
         "phonetic": "/wʊd/",
         "mnemonic": "will 的过去式，字母 o 变 ou",
-        "sentence": "would like to 想要"
+        "sentence": "would like to 想要",
+        "pos": "aux.",
+        "sentence_cn": "想要"
       },
       {
         "word": "wound",
         "phonetic": "/wuːnd/",
         "mnemonic": "联想：谐音“捂的”→伤口要捂着→伤口",
-        "sentence": "a knife wound 刀伤"
+        "sentence": "a knife wound 刀伤",
+        "pos": "n./v.",
+        "sentence_cn": "刀伤"
       },
       {
         "word": "write",
         "phonetic": "/raɪt/",
         "mnemonic": "简单词，w 不发音",
-        "sentence": "write down 写下来"
+        "sentence": "write down 写下来",
+        "pos": "v.",
+        "sentence_cn": "写下来"
       }
     ],
     "lecture_blocks": [

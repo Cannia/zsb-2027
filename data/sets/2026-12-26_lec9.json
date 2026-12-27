@@ -9,61 +9,81 @@
         "word": "walk",
         "phonetic": "/wɔːk/",
         "mnemonic": "简单词",
-        "sentence": "walk to school 走路上学"
+        "sentence": "walk to school 走路上学",
+        "pos": "v./n.",
+        "sentence_cn": "走路上学"
       },
       {
         "word": "want",
         "phonetic": "/wɒnt/",
         "mnemonic": "简单词",
-        "sentence": "want to do 想做"
+        "sentence": "want to do 想做",
+        "pos": "v.",
+        "sentence_cn": "想做"
       },
       {
         "word": "warm",
         "phonetic": "/wɔːm/",
         "mnemonic": "联想：war（战争）+m→战壕里的篝火→温暖",
-        "sentence": "a warm welcome 热情的欢迎"
+        "sentence": "a warm welcome 热情的欢迎",
+        "pos": "adj.",
+        "sentence_cn": "热情的欢迎"
       },
       {
         "word": "waste",
         "phonetic": "/weɪst/",
         "mnemonic": "联想：谐音“喂死它”→喂太多全是浪费",
-        "sentence": "a waste of time 浪费时间"
+        "sentence": "a waste of time 浪费时间",
+        "pos": "v./n.",
+        "sentence_cn": "浪费时间"
       },
       {
         "word": "watch",
         "phonetic": "/wɒtʃ/",
         "mnemonic": "简单词",
-        "sentence": "watch a movie 看电影"
+        "sentence": "watch a movie 看电影",
+        "pos": "v./n.",
+        "sentence_cn": "看电影"
       },
       {
         "word": "weak",
         "phonetic": "/wiːk/",
         "mnemonic": "联想：谐音 week（一周）→生病躺了一周→虚弱",
-        "sentence": "weak point 弱点"
+        "sentence": "weak point 弱点",
+        "pos": "adj.",
+        "sentence_cn": "弱点"
       },
       {
         "word": "wealth",
         "phonetic": "/welθ/",
         "mnemonic": "weal（富足）+-th（名词后缀）→财富",
-        "sentence": "a wealth of experience 丰富的经验"
+        "sentence": "a wealth of experience 丰富的经验",
+        "pos": "n.",
+        "sentence_cn": "丰富的经验"
       },
       {
         "word": "wear",
         "phonetic": "/weə(r)/",
         "mnemonic": "联想：w+ear（耳朵）→耳朵上戴着耳环→穿戴",
-        "sentence": "wear a uniform 穿制服"
+        "sentence": "wear a uniform 穿制服",
+        "pos": "v.",
+        "sentence_cn": "穿制服"
       },
       {
         "word": "weather",
         "phonetic": "/ˈweðə(r)/",
         "mnemonic": "联想：we+at+her→我们看天气决定穿什么",
-        "sentence": "weather forecast 天气预报"
+        "sentence": "weather forecast 天气预报",
+        "pos": "n.",
+        "sentence_cn": "天气预报"
       },
       {
         "word": "website",
         "phonetic": "/ˈwebsaɪt/",
         "mnemonic": "web（网）+site（地点）→网站",
-        "sentence": "official website 官方网站"
+        "sentence": "official website 官方网站",
+        "pos": "n.",
+        "sentence_cn": "官方网站"
       }
     ],
     "lecture_blocks": [
