@@ -77,27 +77,62 @@
   }
  ],
  "vocab_debt": [
-  "permit",
-  "persuade",
-  "physical",
-  "quality",
-  "quit",
-  "range",
-  "rate",
-  "receive"
+  {
+   "word": "permit",
+   "meaning": "允许、许可证",
+   "mnemonic": "per(通过)+mit(送)→放行通过→允许"
+  },
+  {
+   "word": "persuade",
+   "meaning": "说服、劝说",
+   "mnemonic": "per(彻底)+suade(劝)→劝到底→说服"
+  },
+  {
+   "word": "physical",
+   "meaning": "身体的、物理的",
+   "mnemonic": "phys(自然/身体)+ical→身体的"
+  },
+  {
+   "word": "quality",
+   "meaning": "质量、品质",
+   "mnemonic": "qual(性质)+ity→性质好坏→质量"
+  },
+  {
+   "word": "quit",
+   "meaning": "退出、放弃",
+   "mnemonic": "联想：quit=qu(it) 不干了→退出"
+  },
+  {
+   "word": "range",
+   "meaning": "范围、幅度",
+   "mnemonic": "联想：山脉(range)绵延的范围"
+  },
+  {
+   "word": "rate",
+   "meaning": "比率、速度；评价",
+   "mnemonic": "联想：心率(heart rate)→比率/速度"
+  },
+  {
+   "word": "receive",
+   "meaning": "收到、接收",
+   "mnemonic": "re(回)+ceive(拿)→拿回来→收到"
+  }
  ],
  "vocab_revisit": [
   {
    "word": "tend",
-   "meaning": "倾向、照料"
+   "meaning": "倾向、照料",
+   "mnemonic": "tend(伸展)→倾向于；照料"
   },
   {
    "word": "satisfy",
-   "meaning": "满足"
+   "meaning": "满足",
+   "mnemonic": "satis(足够)+fy(使)→使满足"
   },
   {
    "word": "urge",
-   "meaning": "催促"
+   "meaning": "催促",
+   "mnemonic": "联想：urge=urgent(紧急)的近亲→催促"
   }
  ],
  "mgmt_terms": {
@@ -139,8 +174,8 @@
   {
    "subject": "工程项目管理",
    "title": "双代号网络图",
-   "abbr": "顺推取大、逆推取小、时差为零、命悬一线",
-   "scene": "TF=LS-ES=0即关键工作，连成关键线路"
+   "abbr": "顺推取大、逆推取小、时差最小、命悬一线",
+   "scene": "总时差最小的工作为关键工作（Tp=Tc时TF=0），连成关键线路"
   }
  ]
 }
