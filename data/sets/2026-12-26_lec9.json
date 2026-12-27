@@ -1,188 +1,260 @@
 {
-  "set_id": "2026-12-26_lec9",
-  "title": "第9讲·生产要素管理",
-  "date": "2026-12-24",
-  "status": "pending",
-  "study": {
-    "vocab": [
-      {
-        "word": "walk",
-        "phonetic": "/wɔːk/",
-        "mnemonic": "简单词",
-        "sentence": "walk to school 走路上学",
-        "pos": "v./n.",
-        "sentence_cn": "走路上学"
-      },
-      {
-        "word": "want",
-        "phonetic": "/wɒnt/",
-        "mnemonic": "简单词",
-        "sentence": "want to do 想做",
-        "pos": "v.",
-        "sentence_cn": "想做"
-      },
-      {
-        "word": "warm",
-        "phonetic": "/wɔːm/",
-        "mnemonic": "联想：war（战争）+m→战壕里的篝火→温暖",
-        "sentence": "a warm welcome 热情的欢迎",
-        "pos": "adj.",
-        "sentence_cn": "热情的欢迎"
-      },
-      {
-        "word": "waste",
-        "phonetic": "/weɪst/",
-        "mnemonic": "联想：谐音“喂死它”→喂太多全是浪费",
-        "sentence": "a waste of time 浪费时间",
-        "pos": "v./n.",
-        "sentence_cn": "浪费时间"
-      },
-      {
-        "word": "watch",
-        "phonetic": "/wɒtʃ/",
-        "mnemonic": "简单词",
-        "sentence": "watch a movie 看电影",
-        "pos": "v./n.",
-        "sentence_cn": "看电影"
-      },
-      {
-        "word": "weak",
-        "phonetic": "/wiːk/",
-        "mnemonic": "联想：谐音 week（一周）→生病躺了一周→虚弱",
-        "sentence": "weak point 弱点",
-        "pos": "adj.",
-        "sentence_cn": "弱点"
-      },
-      {
-        "word": "wealth",
-        "phonetic": "/welθ/",
-        "mnemonic": "weal（富足）+-th（名词后缀）→财富",
-        "sentence": "a wealth of experience 丰富的经验",
-        "pos": "n.",
-        "sentence_cn": "丰富的经验"
-      },
-      {
-        "word": "wear",
-        "phonetic": "/weə(r)/",
-        "mnemonic": "联想：w+ear（耳朵）→耳朵上戴着耳环→穿戴",
-        "sentence": "wear a uniform 穿制服",
-        "pos": "v.",
-        "sentence_cn": "穿制服"
-      },
-      {
-        "word": "weather",
-        "phonetic": "/ˈweðə(r)/",
-        "mnemonic": "联想：we+at+her→我们看天气决定穿什么",
-        "sentence": "weather forecast 天气预报",
-        "pos": "n.",
-        "sentence_cn": "天气预报"
-      },
-      {
-        "word": "website",
-        "phonetic": "/ˈwebsaɪt/",
-        "mnemonic": "web（网）+site（地点）→网站",
-        "sentence": "official website 官方网站",
-        "pos": "n.",
-        "sentence_cn": "官方网站"
-      }
-    ],
-    "lecture_blocks": [
-      {
-        "heading": "生产要素管理",
-        "body": "出处：丁士昭《工程项目管理（第二版）》。生产要素就是干活要用的东西：**劳动力、材料、机械设备、资金、技术、施工现场条件**等。现场管理五要素口诀**“人机料法环”**，画面是开工前的点名：人（劳动力）、机（机械设备）、料（材料）、法（方法、工艺技术）、环（施工现场环境）。",
-        "mnemonic": "人机料法环 = 开工先点名"
-      },
-      {
-        "heading": "三要求与易混",
-        "body": "要素管理三要求：**优化配置**（按需要配，不多不少）、**动态管理**（随项目进展及时调整，不是一次配足全程不动）、**节约使用**。易混：监理单位、政府部门是外部干系人，**不是生产要素**；“法”指方法工艺技术，不是法律。",
-        "mnemonic": "优化配置 / 动态管理 / 节约使用"
-      }
+ "set_id": "2026-12-26_lec9",
+ "title": "第9讲·生产要素管理",
+ "date": "2026-12-24",
+ "status": "pending",
+ "study": {
+  "vocab": [
+   {
+    "word": "walk",
+    "phonetic": "/wɔːk/",
+    "mnemonic": "简单词",
+    "sentence": "walk to school 走路上学",
+    "pos": "v./n.",
+    "sentence_cn": "走路上学",
+    "meanings": [
+     {
+      "pos": "v.",
+      "cn": "步行"
+     },
+     {
+      "pos": "n.",
+      "cn": "散步"
+     }
     ]
-  },
-  "questions": [
-    {
-      "id": "q1",
-      "kind": "choice",
-      "category": "新题·单选【依据】工管·生产要素管理·单选",
-      "prompt": "下列不属于工程项目生产要素的是（ ）",
-      "options": [
-        "A. 劳动力",
-        "B. 材料",
-        "C. 机械设备",
-        "D. 工程监理单位"
-      ]
-    },
-    {
-      "id": "q2",
-      "kind": "choice",
-      "category": "新题·判断【依据】工管·生产要素管理·判断",
-      "prompt": "判断题：“人机料法环”中的“环”指的是施工现场环境。",
-      "options": [
-        "对",
-        "错"
-      ]
-    },
-    {
-      "id": "q3",
-      "kind": "choice",
-      "category": "新题·单选【依据】工管·生产要素管理·单选",
-      "prompt": "生产要素随项目进展及时调整配置，属于（ ）",
-      "options": [
-        "A. 动态管理",
-        "B. 静态管理",
-        "C. 综合管理",
-        "D. 目标管理"
-      ]
-    },
-    {
-      "id": "q4",
-      "kind": "choice",
-      "category": "新题·判断【依据】工管·生产要素管理·判断",
-      "prompt": "判断题：生产要素应在开工时一次配足，全程保持不变。",
-      "options": [
-        "对",
-        "错"
-      ]
-    },
-    {
-      "id": "q5",
-      "kind": "short",
-      "category": "新题·简答【依据】工管·生产要素管理·问答",
-      "prompt": "简答：“人机料法环”分别指什么？（写出 3 个就算过）"
-    },
-    {
-      "id": "q6",
-      "kind": "choice",
-      "category": "复习·判断【依据】工管·组织·判断",
-      "prompt": "三重角色·重新计数第 2 晚（判断题）：项目经理是项目中的领导者、协调者和决策者。",
-      "options": [
-        "对",
-        "错"
-      ]
-    },
-    {
-      "id": "q7",
-      "kind": "vocab_quiz",
-      "category": "复习·英语回访",
-      "prompt": "单词回访：说出中文意思",
-      "items": [
-        "tend",
-        "satisfy"
-      ]
-    },
-    {
-      "id": "q8",
-      "kind": "vocab_quiz",
-      "category": "英语抽考",
-      "prompt": "今晚抽考 5 个：写出中文释义",
-      "items": [
-        "wealth",
-        "wear",
-        "weather",
-        "waste",
-        "weak"
-      ]
-    }
+   },
+   {
+    "word": "want",
+    "phonetic": "/wɒnt/",
+    "mnemonic": "简单词",
+    "sentence": "want to do 想做",
+    "pos": "v.",
+    "sentence_cn": "想做",
+    "meanings": [
+     {
+      "pos": "v.",
+      "cn": "想要"
+     }
+    ]
+   },
+   {
+    "word": "warm",
+    "phonetic": "/wɔːm/",
+    "mnemonic": "联想：war（战争）+m→战壕里的篝火→温暖",
+    "sentence": "a warm welcome 热情的欢迎",
+    "pos": "adj.",
+    "sentence_cn": "热情的欢迎",
+    "meanings": [
+     {
+      "pos": "adj.",
+      "cn": "温暖的；热情的"
+     }
+    ]
+   },
+   {
+    "word": "waste",
+    "phonetic": "/weɪst/",
+    "mnemonic": "联想：谐音“喂死它”→喂太多全是浪费",
+    "sentence": "a waste of time 浪费时间",
+    "pos": "v./n.",
+    "sentence_cn": "浪费时间",
+    "meanings": [
+     {
+      "pos": "v.",
+      "cn": "浪费"
+     },
+     {
+      "pos": "n.",
+      "cn": "废物；浪费"
+     }
+    ]
+   },
+   {
+    "word": "watch",
+    "phonetic": "/wɒtʃ/",
+    "mnemonic": "简单词",
+    "sentence": "watch a movie 看电影",
+    "pos": "v./n.",
+    "sentence_cn": "看电影",
+    "meanings": [
+     {
+      "pos": "v.",
+      "cn": "观看"
+     },
+     {
+      "pos": "n.",
+      "cn": "手表"
+     }
+    ]
+   },
+   {
+    "word": "weak",
+    "phonetic": "/wiːk/",
+    "mnemonic": "联想：谐音 week（一周）→生病躺了一周→虚弱",
+    "sentence": "weak point 弱点",
+    "pos": "adj.",
+    "sentence_cn": "弱点",
+    "meanings": [
+     {
+      "pos": "adj.",
+      "cn": "虚弱的；差的"
+     }
+    ]
+   },
+   {
+    "word": "wealth",
+    "phonetic": "/welθ/",
+    "mnemonic": "weal（富足）+-th（名词后缀）→财富",
+    "sentence": "a wealth of experience 丰富的经验",
+    "pos": "n.",
+    "sentence_cn": "丰富的经验",
+    "meanings": [
+     {
+      "pos": "n.",
+      "cn": "财富"
+     }
+    ]
+   },
+   {
+    "word": "wear",
+    "phonetic": "/weə(r)/",
+    "mnemonic": "联想：w+ear（耳朵）→耳朵上戴着耳环→穿戴",
+    "sentence": "wear a uniform 穿制服",
+    "pos": "v.",
+    "sentence_cn": "穿制服",
+    "meanings": [
+     {
+      "pos": "v.",
+      "cn": "穿；戴"
+     }
+    ]
+   },
+   {
+    "word": "weather",
+    "phonetic": "/ˈweðə(r)/",
+    "mnemonic": "联想：we+at+her→我们看天气决定穿什么",
+    "sentence": "weather forecast 天气预报",
+    "pos": "n.",
+    "sentence_cn": "天气预报",
+    "meanings": [
+     {
+      "pos": "n.",
+      "cn": "天气"
+     }
+    ]
+   },
+   {
+    "word": "website",
+    "phonetic": "/ˈwebsaɪt/",
+    "mnemonic": "web（网）+site（地点）→网站",
+    "sentence": "official website 官方网站",
+    "pos": "n.",
+    "sentence_cn": "官方网站",
+    "meanings": [
+     {
+      "pos": "n.",
+      "cn": "网站"
+     }
+    ]
+   }
   ],
-  "grading": null
+  "lecture_blocks": [
+   {
+    "heading": "生产要素管理",
+    "body": "出处：丁士昭《工程项目管理（第二版）》。生产要素就是干活要用的东西：**劳动力、材料、机械设备、资金、技术、施工现场条件**等。现场管理五要素口诀**“人机料法环”**，画面是开工前的点名：人（劳动力）、机（机械设备）、料（材料）、法（方法、工艺技术）、环（施工现场环境）。",
+    "mnemonic": "人机料法环 = 开工先点名"
+   },
+   {
+    "heading": "三要求与易混",
+    "body": "要素管理三要求：**优化配置**（按需要配，不多不少）、**动态管理**（随项目进展及时调整，不是一次配足全程不动）、**节约使用**。易混：监理单位、政府部门是外部干系人，**不是生产要素**；“法”指方法工艺技术，不是法律。",
+    "mnemonic": "优化配置 / 动态管理 / 节约使用"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "id": "q1",
+   "kind": "choice",
+   "category": "新题·单选【依据】工管·生产要素管理·单选",
+   "prompt": "下列不属于工程项目生产要素的是（ ）",
+   "options": [
+    "A. 劳动力",
+    "B. 材料",
+    "C. 机械设备",
+    "D. 工程监理单位"
+   ]
+  },
+  {
+   "id": "q2",
+   "kind": "choice",
+   "category": "新题·判断【依据】工管·生产要素管理·判断",
+   "prompt": "判断题：“人机料法环”中的“环”指的是施工现场环境。",
+   "options": [
+    "对",
+    "错"
+   ]
+  },
+  {
+   "id": "q3",
+   "kind": "choice",
+   "category": "新题·单选【依据】工管·生产要素管理·单选",
+   "prompt": "生产要素随项目进展及时调整配置，属于（ ）",
+   "options": [
+    "A. 动态管理",
+    "B. 静态管理",
+    "C. 综合管理",
+    "D. 目标管理"
+   ]
+  },
+  {
+   "id": "q4",
+   "kind": "choice",
+   "category": "新题·判断【依据】工管·生产要素管理·判断",
+   "prompt": "判断题：生产要素应在开工时一次配足，全程保持不变。",
+   "options": [
+    "对",
+    "错"
+   ]
+  },
+  {
+   "id": "q5",
+   "kind": "short",
+   "category": "新题·简答【依据】工管·生产要素管理·问答",
+   "prompt": "简答：“人机料法环”分别指什么？（写出 3 个就算过）"
+  },
+  {
+   "id": "q6",
+   "kind": "choice",
+   "category": "复习·判断【依据】工管·组织·判断",
+   "prompt": "三重角色·重新计数第 2 晚（判断题）：项目经理是项目中的领导者、协调者和决策者。",
+   "options": [
+    "对",
+    "错"
+   ]
+  },
+  {
+   "id": "q7",
+   "kind": "vocab_quiz",
+   "category": "复习·英语回访",
+   "prompt": "单词回访：说出中文意思",
+   "items": [
+    "tend",
+    "satisfy"
+   ]
+  },
+  {
+   "id": "q8",
+   "kind": "vocab_quiz",
+   "category": "英语抽考",
+   "prompt": "今晚抽考 5 个：写出中文释义",
+   "items": [
+    "wealth",
+    "wear",
+    "weather",
+    "waste",
+    "weak"
+   ]
+  }
+ ],
+ "grading": null
 }

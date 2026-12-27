@@ -30,7 +30,7 @@ nav button{flex:1;background:none;color:#9aa4b2;border-radius:0;padding:8px 0 7p
 nav button svg{width:21px;height:21px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 nav button.on{color:#f5b942}
 .badge{position:absolute;top:3px;right:calc(50% - 24px);background:#f5b942;color:#191204;font-size:10px;font-weight:800;border-radius:8px;padding:0 5px;line-height:15px;font-variant-numeric:tabular-nums}
-.word{cursor:pointer}.word .sent{display:none;color:#5ec8e6;margin-top:8px}.word.open .sent{display:block}
+.word{cursor:pointer}.word .row{display:flex;gap:12px}.word .left{flex:1;min-width:0}.word .meanings{flex:0 0 38%;border-left:1px solid #242d3b;padding-left:12px;display:flex;flex-direction:column;gap:6px;justify-content:center}.word .meanings div{font-size:14.5px;line-height:1.5}.word .meanings .p{color:#7dd3fc;font-weight:700;margin-right:6px;font-size:13px}.word .sent{display:none;color:#5ec8e6;margin-top:8px}.word.open .sent{display:block}
 .word .more{position:absolute;right:14px;bottom:10px;color:#5a6678;font-size:12px}
 .fuzzy{float:right;background:none;border:0;color:#7c8798;padding:5px 10px;font-size:13px;width:auto;font-weight:600;border-radius:999px}
 .fuzzy.on{background:#f5b942;color:#191204}
@@ -132,7 +132,7 @@ function renderSet(graded){var s=curSet;answers=loadDraft();fuzzy=answers.__fuzz
  if(!s.questions||!s.questions.length){h+='<div class="card">这套旧账原题待完整档案补齐，先记着，不用答。</div>';$('#view').innerHTML=h;return}
  h+='<div id="study">';
  if(s.study.vocab&&s.study.vocab.length)h+='<div class="sec">今日 '+s.study.vocab.length+' 词</div>';
- (s.study.vocab||[]).forEach(function(v){h+='<div class="card word" onclick="this.classList.toggle(\'open\')"><button class="fuzzy'+(fuzzy[v.word]?' on':'')+'" onclick="event.stopPropagation();toggleFuzzy(\''+v.word+'\',this)">模糊</button><h3>'+esc(v.word)+(v.pos?' <span class="pos">'+esc(v.pos)+'</span>':'')+' <span class="muted">'+esc(v.phonetic)+'</span></h3>'+esc(v.mnemonic)+'<div class="sent">'+esc(v.sentence)+(v.sentence_cn?'<br><span class="muted">'+esc(v.sentence_cn)+'</span>':'')+'</div><span class="more">例句 ▾</span></div>'});
+ (s.study.vocab||[]).forEach(function(v){var ms=v.meanings||(v.pos?[{pos:v.pos,cn:v.meaning||''}]:[]);h+='<div class="card word" onclick="this.classList.toggle(\'open\')"><button class="fuzzy'+(fuzzy[v.word]?' on':'')+'" onclick="event.stopPropagation();toggleFuzzy(\''+v.word+'\',this)">模糊</button><div class="row"><div class="left"><h3>'+esc(v.word)+' <span class="muted">'+esc(v.phonetic)+'</span></h3>'+esc(v.mnemonic)+'</div>'+(ms.length?'<div class="meanings">'+ms.map(function(m){return '<div><span class="p">'+esc(m.pos)+'</span>'+esc(m.cn)+'</div>'}).join('')+'</div>':'')+'</div><div class="sent">'+esc(v.sentence)+(v.sentence_cn?'<br><span class="muted">'+esc(v.sentence_cn)+'</span>':'')+'</div><span class="more">例句 ▾</span></div>'});
  if(s.study.lecture_blocks&&s.study.lecture_blocks.length)h+='<div class="sec">核心考点精讲</div>';
  (s.study.lecture_blocks||[]).forEach(function(b){h+='<div class="card"><h3>'+esc(b.heading)+'</h3><p class="lecture">'+bold(b.body)+'</p>'+(b.mnemonic?'<div class="mn"><b>'+esc(b.mnemonic)+'</b></div>':'')+'</div>'});
  if(!graded)h+='<button onclick="startExam()">看完了，锁定资料 → 进入裸考</button>';

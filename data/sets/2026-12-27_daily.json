@@ -1,178 +1,254 @@
 {
-  "set_id": "2026-12-27_daily",
-  "title": "第11讲·双代号网络图与关键线路",
-  "date": "2026-12-27",
-  "status": "pending",
-  "study": {
-    "vocab": [
-      {
-        "word": "factor",
-        "phonetic": "/ˈfæktər/",
-        "mnemonic": "fact(做)+or→起作用的东西→因素",
-        "sentence": "Cost is a key factor in the decision.",
-        "pos": "n.",
-        "sentence_cn": "成本是决策中的关键因素。"
-      },
-      {
-        "word": "gather",
-        "phonetic": "/ˈɡæðər/",
-        "mnemonic": "gath(聚)+er→聚到一起→收集、聚集",
-        "sentence": "Gather your notes before the exam.",
-        "pos": "v.",
-        "sentence_cn": "考试前把笔记收集整理好。"
-      },
-      {
-        "word": "habit",
-        "phonetic": "/ˈhæbɪt/",
-        "mnemonic": "hab(有)+it→一直有的→习惯",
-        "sentence": "Reading every day is a good habit.",
-        "pos": "n.",
-        "sentence_cn": "每天阅读是个好习惯。"
-      },
-      {
-        "word": "feature",
-        "phonetic": "/ˈfiːtʃər/",
-        "mnemonic": "feat(做)+ure→做出来的样子→特征",
-        "sentence": "This phone has a useful new feature.",
-        "pos": "n./v.",
-        "sentence_cn": "这部手机有个实用的新功能。"
-      },
-      {
-        "word": "general",
-        "phonetic": "/ˈdʒenrəl/",
-        "mnemonic": "gener(种类)+al→各类的→一般的、总体的",
-        "sentence": "In general, prices have risen.",
-        "pos": "adj.",
-        "sentence_cn": "总的来说，物价上涨了。"
-      },
-      {
-        "word": "happen",
-        "phonetic": "/ˈhæpən/",
-        "mnemonic": "hap(运气)+en→碰上运气→发生",
-        "sentence": "What happened at the meeting?",
-        "pos": "v.",
-        "sentence_cn": "会上发生了什么？"
-      },
-      {
-        "word": "focus",
-        "phonetic": "/ˈfəʊkəs/",
-        "mnemonic": "foc(火)+us→火的中心→焦点、集中",
-        "sentence": "Focus on the key points.",
-        "pos": "v./n.",
-        "sentence_cn": "专注于关键点。"
-      },
-      {
-        "word": "goal",
-        "phonetic": "/ɡəʊl/",
-        "mnemonic": "联想：球门(goal)→要攻进的终点→目标",
-        "sentence": "Set a clear goal for this month.",
-        "pos": "n.",
-        "sentence_cn": "为这个月定一个明确目标。"
-      },
-      {
-        "word": "handle",
-        "phonetic": "/ˈhændl/",
-        "mnemonic": "hand(手)+le→上手拿→处理、应对",
-        "sentence": "Handle the problem calmly.",
-        "pos": "v./n.",
-        "sentence_cn": "冷静地处理这个问题。"
-      },
-      {
-        "word": "finance",
-        "phonetic": "/ˈfaɪnæns/",
-        "mnemonic": "fin(结束/结算)+ance→结算钱财→财务、金融",
-        "sentence": "He works in finance.",
-        "pos": "n./v.",
-        "sentence_cn": "他在金融行业工作。"
-      }
-    ],
-    "lecture_blocks": [
-      {
-        "heading": "双代号网络图是什么",
-        "body": "双代号网络图用**箭线表示工作**、**节点表示事件**，箭尾节点是工作的开始、箭头节点是结束。两个节点之间只能有一条箭线，节点编号**由小到大、不得重复**。**虚工作**只表示逻辑关系，持续时间为0、不消耗资源，用虚箭线表示——这是选择题最爱考的点。绘图三禁忌：**不许出现循环回路、不许有双向箭头或无箭头连线、不许出现没有箭头节点的箭线**。",
-        "mnemonic": ""
-      },
-      {
-        "heading": "时间参数怎么算",
-        "body": "算工期分两步。**顺推**算最早时间：某工作的最早开始 ES 等于其所有紧前工作最早完成 EF 的**最大值**，`EF=ES+持续时间`。**逆推**算最迟时间：最迟完成 LF 等于其所有紧后工作最迟开始 LS 的**最小值**，`LS=LF−持续时间`。总工期就是终点节点的最早完成时间。**总时差 `TF=LS−ES`**（也等于 LF−EF），表示这项工作最多能拖多久而不影响总工期。",
-        "mnemonic": "顺推取大、逆推取小、时差最小、命悬一线"
-      },
-      {
-        "heading": "关键线路与考点",
-        "body": "**总时差最小的工作为关键工作**（当计划工期等于计算工期 `Tp=Tc` 时，TF=0 的工作为关键工作），由关键工作连成的线路就是**关键线路**，它决定总工期：关键工作拖延一天，总工期就拖延一天；非关键工作在总时差范围内拖延不影响工期。关键线路可能**不止一条**，线路上总持续时间最长的那条就是关键线路。计算题套路：先顺推、再逆推、算 TF、挑总时差最小（`Tp=Tc` 时 TF=0）连线。注意**自由时差**只影响紧后工作的最早开始，不影响总工期，别和总时差混。",
-        "mnemonic": "时差最小、命悬一线——关键线路像命线，动它工期就动"
-      }
+ "set_id": "2026-12-27_daily",
+ "title": "第11讲·双代号网络图与关键线路",
+ "date": "2026-12-27",
+ "status": "pending",
+ "study": {
+  "vocab": [
+   {
+    "word": "factor",
+    "phonetic": "/ˈfæktər/",
+    "mnemonic": "fact(做)+or→起作用的东西→因素",
+    "sentence": "Cost is a key factor in the decision.",
+    "pos": "n.",
+    "sentence_cn": "成本是决策中的关键因素。",
+    "meanings": [
+     {
+      "pos": "n.",
+      "cn": "因素"
+     }
     ]
-  },
-  "questions": [
-    {
-      "id": "q1",
-      "kind": "vocab_quiz",
-      "category": "英语抽考（前缀已打散）【依据】英语·词汇",
-      "prompt": "写出下列5个词的中文释义",
-      "items": [
-        "quit",
-        "permit",
-        "urge",
-        "range",
-        "satisfy"
-      ]
-    },
-    {
-      "id": "q2",
-      "kind": "choice",
-      "category": "新题【依据】工管·进度管理·单选·待官方大纲",
-      "prompt": "双代号网络图中，虚工作的作用是（ ）",
-      "options": [
-        "消耗资源",
-        "表示逻辑关系",
-        "缩短工期",
-        "代替关键工作"
-      ]
-    },
-    {
-      "id": "q3",
-      "kind": "order",
-      "category": "复习题·薄弱点【依据】工管·范围管理·排序·待官方大纲",
-      "prompt": "请按正确顺序点击排列范围管理五步：",
-      "options": [
-        "控制范围",
-        "规划范围",
-        "确认范围",
-        "定义范围",
-        "创建WBS"
-      ]
-    },
-    {
-      "id": "q4",
-      "kind": "calc",
-      "category": "新题【依据】工管·成本管理·计算（挣值法）·待官方大纲",
-      "prompt": "某项目 EV=200万、AC=220万、PV=170万，求 CV、SV、CPI、SPI 并判断超支/提前。"
-    },
-    {
-      "id": "q5",
-      "kind": "term",
-      "category": "复习题【依据】管理学·控制·名解（真题高频池）",
-      "prompt": "名词解释：同期控制"
-    },
-    {
-      "id": "q6",
-      "kind": "choice",
-      "category": "新题【依据】工管·招投标与合同·单选·待官方大纲",
-      "prompt": "招标人对已发出的招标文件进行澄清或修改，应在投标截止时间至少（ ）日前通知所有投标人",
-      "options": [
-        "5",
-        "10",
-        "15",
-        "20"
-      ]
-    },
-    {
-      "id": "q7",
-      "kind": "short",
-      "category": "复习题·销账战【依据】工管·组织·简答·待官方大纲",
-      "prompt": "项目经理在项目组织中的三重角色是什么？"
-    }
+   },
+   {
+    "word": "gather",
+    "phonetic": "/ˈɡæðər/",
+    "mnemonic": "gath(聚)+er→聚到一起→收集、聚集",
+    "sentence": "Gather your notes before the exam.",
+    "pos": "v.",
+    "sentence_cn": "考试前把笔记收集整理好。",
+    "meanings": [
+     {
+      "pos": "v.",
+      "cn": "收集；聚集"
+     }
+    ]
+   },
+   {
+    "word": "habit",
+    "phonetic": "/ˈhæbɪt/",
+    "mnemonic": "hab(有)+it→一直有的→习惯",
+    "sentence": "Reading every day is a good habit.",
+    "pos": "n.",
+    "sentence_cn": "每天阅读是个好习惯。",
+    "meanings": [
+     {
+      "pos": "n.",
+      "cn": "习惯"
+     }
+    ]
+   },
+   {
+    "word": "feature",
+    "phonetic": "/ˈfiːtʃər/",
+    "mnemonic": "feat(做)+ure→做出来的样子→特征",
+    "sentence": "This phone has a useful new feature.",
+    "pos": "n./v.",
+    "sentence_cn": "这部手机有个实用的新功能。",
+    "meanings": [
+     {
+      "pos": "n.",
+      "cn": "特征；功能"
+     },
+     {
+      "pos": "v.",
+      "cn": "以…为特色"
+     }
+    ]
+   },
+   {
+    "word": "general",
+    "phonetic": "/ˈdʒenrəl/",
+    "mnemonic": "gener(种类)+al→各类的→一般的、总体的",
+    "sentence": "In general, prices have risen.",
+    "pos": "adj.",
+    "sentence_cn": "总的来说，物价上涨了。",
+    "meanings": [
+     {
+      "pos": "adj.",
+      "cn": "一般的；总体的"
+     }
+    ]
+   },
+   {
+    "word": "happen",
+    "phonetic": "/ˈhæpən/",
+    "mnemonic": "hap(运气)+en→碰上运气→发生",
+    "sentence": "What happened at the meeting?",
+    "pos": "v.",
+    "sentence_cn": "会上发生了什么？",
+    "meanings": [
+     {
+      "pos": "v.",
+      "cn": "发生"
+     }
+    ]
+   },
+   {
+    "word": "focus",
+    "phonetic": "/ˈfəʊkəs/",
+    "mnemonic": "foc(火)+us→火的中心→焦点、集中",
+    "sentence": "Focus on the key points.",
+    "pos": "v./n.",
+    "sentence_cn": "专注于关键点。",
+    "meanings": [
+     {
+      "pos": "v.",
+      "cn": "集中；专注"
+     },
+     {
+      "pos": "n.",
+      "cn": "焦点"
+     }
+    ]
+   },
+   {
+    "word": "goal",
+    "phonetic": "/ɡəʊl/",
+    "mnemonic": "联想：球门(goal)→要攻进的终点→目标",
+    "sentence": "Set a clear goal for this month.",
+    "pos": "n.",
+    "sentence_cn": "为这个月定一个明确目标。",
+    "meanings": [
+     {
+      "pos": "n.",
+      "cn": "目标；球门"
+     }
+    ]
+   },
+   {
+    "word": "handle",
+    "phonetic": "/ˈhændl/",
+    "mnemonic": "hand(手)+le→上手拿→处理、应对",
+    "sentence": "Handle the problem calmly.",
+    "pos": "v./n.",
+    "sentence_cn": "冷静地处理这个问题。",
+    "meanings": [
+     {
+      "pos": "v.",
+      "cn": "处理；应对"
+     },
+     {
+      "pos": "n.",
+      "cn": "把手"
+     }
+    ]
+   },
+   {
+    "word": "finance",
+    "phonetic": "/ˈfaɪnæns/",
+    "mnemonic": "fin(结束/结算)+ance→结算钱财→财务、金融",
+    "sentence": "He works in finance.",
+    "pos": "n./v.",
+    "sentence_cn": "他在金融行业工作。",
+    "meanings": [
+     {
+      "pos": "n.",
+      "cn": "财务；金融"
+     },
+     {
+      "pos": "v.",
+      "cn": "资助"
+     }
+    ]
+   }
   ],
-  "grading": null
+  "lecture_blocks": [
+   {
+    "heading": "双代号网络图是什么",
+    "body": "双代号网络图用**箭线表示工作**、**节点表示事件**，箭尾节点是工作的开始、箭头节点是结束。两个节点之间只能有一条箭线，节点编号**由小到大、不得重复**。**虚工作**只表示逻辑关系，持续时间为0、不消耗资源，用虚箭线表示——这是选择题最爱考的点。绘图三禁忌：**不许出现循环回路、不许有双向箭头或无箭头连线、不许出现没有箭头节点的箭线**。",
+    "mnemonic": ""
+   },
+   {
+    "heading": "时间参数怎么算",
+    "body": "算工期分两步。**顺推**算最早时间：某工作的最早开始 ES 等于其所有紧前工作最早完成 EF 的**最大值**，`EF=ES+持续时间`。**逆推**算最迟时间：最迟完成 LF 等于其所有紧后工作最迟开始 LS 的**最小值**，`LS=LF−持续时间`。总工期就是终点节点的最早完成时间。**总时差 `TF=LS−ES`**（也等于 LF−EF），表示这项工作最多能拖多久而不影响总工期。",
+    "mnemonic": "顺推取大、逆推取小、时差最小、命悬一线"
+   },
+   {
+    "heading": "关键线路与考点",
+    "body": "**总时差最小的工作为关键工作**（当计划工期等于计算工期 `Tp=Tc` 时，TF=0 的工作为关键工作），由关键工作连成的线路就是**关键线路**，它决定总工期：关键工作拖延一天，总工期就拖延一天；非关键工作在总时差范围内拖延不影响工期。关键线路可能**不止一条**，线路上总持续时间最长的那条就是关键线路。计算题套路：先顺推、再逆推、算 TF、挑总时差最小（`Tp=Tc` 时 TF=0）连线。注意**自由时差**只影响紧后工作的最早开始，不影响总工期，别和总时差混。",
+    "mnemonic": "时差最小、命悬一线——关键线路像命线，动它工期就动"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "id": "q1",
+   "kind": "vocab_quiz",
+   "category": "英语抽考（前缀已打散）【依据】英语·词汇",
+   "prompt": "写出下列5个词的中文释义",
+   "items": [
+    "quit",
+    "permit",
+    "urge",
+    "range",
+    "satisfy"
+   ]
+  },
+  {
+   "id": "q2",
+   "kind": "choice",
+   "category": "新题【依据】工管·进度管理·单选·待官方大纲",
+   "prompt": "双代号网络图中，虚工作的作用是（ ）",
+   "options": [
+    "消耗资源",
+    "表示逻辑关系",
+    "缩短工期",
+    "代替关键工作"
+   ]
+  },
+  {
+   "id": "q3",
+   "kind": "order",
+   "category": "复习题·薄弱点【依据】工管·范围管理·排序·待官方大纲",
+   "prompt": "请按正确顺序点击排列范围管理五步：",
+   "options": [
+    "控制范围",
+    "规划范围",
+    "确认范围",
+    "定义范围",
+    "创建WBS"
+   ]
+  },
+  {
+   "id": "q4",
+   "kind": "calc",
+   "category": "新题【依据】工管·成本管理·计算（挣值法）·待官方大纲",
+   "prompt": "某项目 EV=200万、AC=220万、PV=170万，求 CV、SV、CPI、SPI 并判断超支/提前。"
+  },
+  {
+   "id": "q5",
+   "kind": "term",
+   "category": "复习题【依据】管理学·控制·名解（真题高频池）",
+   "prompt": "名词解释：同期控制"
+  },
+  {
+   "id": "q6",
+   "kind": "choice",
+   "category": "新题【依据】工管·招投标与合同·单选·待官方大纲",
+   "prompt": "招标人对已发出的招标文件进行澄清或修改，应在投标截止时间至少（ ）日前通知所有投标人",
+   "options": [
+    "5",
+    "10",
+    "15",
+    "20"
+   ]
+  },
+  {
+   "id": "q7",
+   "kind": "short",
+   "category": "复习题·销账战【依据】工管·组织·简答·待官方大纲",
+   "prompt": "项目经理在项目组织中的三重角色是什么？"
+  }
+ ],
+ "grading": null
 }
