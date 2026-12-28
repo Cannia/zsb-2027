@@ -1,11 +1,19 @@
 {
- "updated_at": "2026-12-27 22:44",
+ "updated_at": "2026-12-28 21:40",
  "milestones": {
   "prereg_start": "2027-01-12",
   "pay_deadline": "2027-01-23",
   "exam_date": "2027-03-27"
  },
  "pending_sets": [
+  {
+   "set_id": "2026-12-28_daily",
+   "title": "第12讲·工期优化与进度调整",
+   "date": "2026-12-28",
+   "type": "daily",
+   "question_count": 8,
+   "tag": "今晚"
+  },
   {
    "set_id": "2026-12-26_lec9",
    "title": "第9讲·生产要素管理",

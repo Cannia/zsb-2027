@@ -1,0 +1,262 @@
+{
+ "set_id": "2026-12-28_daily",
+ "title": "第12讲·工期优化与进度调整",
+ "date": "2026-12-28",
+ "status": "pending",
+ "study": {
+  "vocab": [
+   {
+    "word": "balance",
+    "phonetic": "/ˈbæləns/",
+    "mnemonic": "bal(两边)+ance→两边一样重→平衡；余额",
+    "sentence": "Keep a balance between study and rest.",
+    "pos": "v.",
+    "sentence_cn": "在学习和休息之间保持平衡。",
+    "meanings": [
+     {
+      "pos": "n.",
+      "cn": "平衡；余额"
+     },
+     {
+      "pos": "v.",
+      "cn": "使平衡"
+     }
+    ]
+   },
+   {
+    "word": "culture",
+    "phonetic": "/ˈkʌltʃər/",
+    "mnemonic": "cult(耕作/培养)+ure→培养出来的→文化",
+    "sentence": "Every company has its own culture.",
+    "pos": "n.",
+    "sentence_cn": "每家公司都有自己的文化。",
+    "meanings": [
+     {
+      "pos": "n.",
+      "cn": "文化"
+     }
+    ]
+   },
+   {
+    "word": "distance",
+    "phonetic": "/ˈdɪstəns/",
+    "mnemonic": "dis(分开)+stance(站立)→站得远远的→距离",
+    "sentence": "The distance to school is two kilometres.",
+    "pos": "n.",
+    "sentence_cn": "到学校的距离是两公里。",
+    "meanings": [
+     {
+      "pos": "n.",
+      "cn": "距离"
+     }
+    ]
+   },
+   {
+    "word": "economy",
+    "phonetic": "/ɪˈkɒnəmi/",
+    "mnemonic": "eco(家)+nomy(管理)→管家理财→经济",
+    "sentence": "The economy is growing slowly.",
+    "pos": "n.",
+    "sentence_cn": "经济正在缓慢增长。",
+    "meanings": [
+     {
+      "pos": "n.",
+      "cn": "经济"
+     }
+    ]
+   },
+   {
+    "word": "frequent",
+    "phonetic": "/ˈfriːkwənt/",
+    "mnemonic": "freq(人群/拥挤)+ent→人来人往→频繁的",
+    "sentence": "Frequent practice makes progress.",
+    "pos": "adj.",
+    "sentence_cn": "频繁练习才能进步。",
+    "meanings": [
+     {
+      "pos": "adj.",
+      "cn": "频繁的；经常的"
+     }
+    ]
+   },
+   {
+    "word": "gradual",
+    "phonetic": "/ˈɡrædʒuəl/",
+    "mnemonic": "grad(步)+ual→一步一步的→逐渐的",
+    "sentence": "There was a gradual improvement in his score.",
+    "pos": "adj.",
+    "sentence_cn": "他的成绩逐渐提高了。",
+    "meanings": [
+     {
+      "pos": "adj.",
+      "cn": "逐渐的"
+     }
+    ]
+   },
+   {
+    "word": "income",
+    "phonetic": "/ˈɪnkʌm/",
+    "mnemonic": "in(进来)+come(来)→进来的钱→收入",
+    "sentence": "His income comes from his job.",
+    "pos": "n.",
+    "sentence_cn": "他的收入来自他的工作。",
+    "meanings": [
+     {
+      "pos": "n.",
+      "cn": "收入"
+     }
+    ]
+   },
+   {
+    "word": "journey",
+    "phonetic": "/ˈdʒɜːni/",
+    "mnemonic": "jour(一天)+ney→一天的路程→旅程",
+    "sentence": "The journey took three hours.",
+    "pos": "n.",
+    "sentence_cn": "这段旅程花了三个小时。",
+    "meanings": [
+     {
+      "pos": "n.",
+      "cn": "旅程；行程"
+     }
+    ]
+   },
+   {
+    "word": "knowledge",
+    "phonetic": "/ˈnɒlɪdʒ/",
+    "mnemonic": "know(知道)+ledge→知道的东西→知识",
+    "sentence": "Knowledge grows when it is shared.",
+    "pos": "n.",
+    "sentence_cn": "知识在分享中增长。",
+    "meanings": [
+     {
+      "pos": "n.",
+      "cn": "知识"
+     }
+    ]
+   },
+   {
+    "word": "luggage",
+    "phonetic": "/ˈlʌɡɪdʒ/",
+    "mnemonic": "lug(拖)+age→拖着走的东西→行李",
+    "sentence": "Please keep your luggage with you.",
+    "pos": "n.",
+    "sentence_cn": "请随身保管你的行李。",
+    "meanings": [
+     {
+      "pos": "n.",
+      "cn": "行李"
+     }
+    ]
+   }
+  ],
+  "lecture_blocks": [
+   {
+    "heading": "先说人话：工期优化是什么",
+    "body": "🔴 **工期优化**就是大白话的「赶工期」：原计划算出的总工期太长、赶不上要求完工的日期，就想办法把工期压短。好比装修队说要40天，你月底必须入住，只剩30天，就得想办法压缩。压缩只能动**关键工作**（昨晚学的：总时差最小、决定总工期的那串工作），因为非关键工作本来就有富余时间，压它总工期一点不变，白花钱。口诀画面：**堵车只疏通主干道，疏通小巷子没用**。",
+    "mnemonic": "压工期只压关键，压错地方白花钱",
+    "svg": "<svg viewBox=\"0 0 360 130\"><rect x=\"125\" y=\"8\" width=\"110\" height=\"34\" rx=\"10\" fill=\"#f59e0b\"/><text x=\"180\" y=\"30\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#111\">工期优化</text><rect x=\"10\" y=\"70\" width=\"78\" height=\"46\" rx=\"10\" fill=\"rgba(255,255,255,.03)\" stroke=\"#22d3ee\"/><text x=\"49\" y=\"98\" text-anchor=\"middle\" font-size=\"12\" fill=\"#d8dee9\">查总工期</text><line x1=\"180\" y1=\"42\" x2=\"49\" y2=\"68\" stroke=\"#22d3ee\" stroke-width=\"1.5\"/><rect x=\"96\" y=\"70\" width=\"78\" height=\"46\" rx=\"10\" fill=\"rgba(255,255,255,.03)\" stroke=\"#a78bfa\"/><text x=\"135\" y=\"98\" text-anchor=\"middle\" font-size=\"12\" fill=\"#d8dee9\">找关键线</text><line x1=\"180\" y1=\"42\" x2=\"135\" y2=\"68\" stroke=\"#a78bfa\" stroke-width=\"1.5\"/><rect x=\"182\" y=\"70\" width=\"78\" height=\"46\" rx=\"10\" fill=\"rgba(255,255,255,.03)\" stroke=\"#34d399\"/><text x=\"221\" y=\"98\" text-anchor=\"middle\" font-size=\"12\" fill=\"#d8dee9\">压缩关键</text><line x1=\"180\" y1=\"42\" x2=\"221\" y2=\"68\" stroke=\"#34d399\" stroke-width=\"1.5\"/><rect x=\"268\" y=\"70\" width=\"78\" height=\"46\" rx=\"10\" fill=\"rgba(255,255,255,.03)\" stroke=\"#f87171\"/><text x=\"307\" y=\"98\" text-anchor=\"middle\" font-size=\"12\" fill=\"#d8dee9\">复核新图</text><line x1=\"180\" y1=\"42\" x2=\"307\" y2=\"68\" stroke=\"#f87171\" stroke-width=\"1.5\"/></svg>"
+   },
+   {
+    "heading": "怎么压：两条路",
+    "body": "🔴 路一 **加资源赶工**：给关键工作加人、加班、加设备，把它本身做快，如砌墙多派一队人。代价是成本上升，所以要挑**压缩一天多花钱最少**的关键工作先压。路二 **改顺序搭接**：把原来先后做的工作改成部分重叠，如墙砌到一半就开始抹灰（专业词叫**搭接**，就是下一道不等上一道全做完、提前进场）。两条红线：🔴 **不能降质量、不能牺牲安全**；压完必须**重新算网络图**，因为原来非关键的线路可能变成新的关键线路，再压就得换对象。",
+    "mnemonic": "加人赶工、搭接重叠；质量安全不让步",
+    "svg": "<svg viewBox=\"0 0 360 130\"><rect x=\"125\" y=\"8\" width=\"110\" height=\"34\" rx=\"10\" fill=\"#f59e0b\"/><text x=\"180\" y=\"30\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#111\">两条压缩路</text><rect x=\"10\" y=\"70\" width=\"78\" height=\"46\" rx=\"10\" fill=\"rgba(255,255,255,.03)\" stroke=\"#22d3ee\"/><text x=\"49\" y=\"98\" text-anchor=\"middle\" font-size=\"12\" fill=\"#d8dee9\">加资源</text><line x1=\"180\" y1=\"42\" x2=\"49\" y2=\"68\" stroke=\"#22d3ee\" stroke-width=\"1.5\"/><rect x=\"96\" y=\"70\" width=\"78\" height=\"46\" rx=\"10\" fill=\"rgba(255,255,255,.03)\" stroke=\"#a78bfa\"/><text x=\"135\" y=\"98\" text-anchor=\"middle\" font-size=\"12\" fill=\"#d8dee9\">改搭接</text><line x1=\"180\" y1=\"42\" x2=\"135\" y2=\"68\" stroke=\"#a78bfa\" stroke-width=\"1.5\"/><rect x=\"182\" y=\"70\" width=\"78\" height=\"46\" rx=\"10\" fill=\"rgba(255,255,255,.03)\" stroke=\"#fbbf24\"/><text x=\"221\" y=\"98\" text-anchor=\"middle\" font-size=\"12\" fill=\"#d8dee9\">挑最便宜</text><line x1=\"180\" y1=\"42\" x2=\"221\" y2=\"68\" stroke=\"#fbbf24\" stroke-width=\"1.5\"/><rect x=\"268\" y=\"70\" width=\"78\" height=\"46\" rx=\"10\" fill=\"rgba(255,255,255,.03)\" stroke=\"#f87171\"/><text x=\"307\" y=\"98\" text-anchor=\"middle\" font-size=\"12\" fill=\"#d8dee9\">重算网络</text><line x1=\"180\" y1=\"42\" x2=\"307\" y2=\"68\" stroke=\"#f87171\" stroke-width=\"1.5\"/></svg>"
+   },
+   {
+    "heading": "进度调整：发现拖延了怎么办",
+    "body": "施工中定期把**实际进度和计划进度对比**（大白话：看看活干到哪了、比原计划慢了多少），发现偏差先判断：拖延的是不是关键工作？🔴 **关键工作拖延，总工期跟着拖**，必须采取措施追回来（加资源、改顺序，方法同上）；**非关键工作拖延没超过它的总时差**（昨晚学的 TF = Total Float 总时差，能拖的富余天数），总工期不受影响，可以先不管。例子：关键工作砌墙慢了2天，完工就晚2天；非关键的绿化慢了1天、它有3天富余，完工日期不变。",
+    "mnemonic": "关键拖延必追，非关键看时差",
+    "svg": "<svg viewBox=\"0 0 360 130\"><rect x=\"125\" y=\"8\" width=\"110\" height=\"34\" rx=\"10\" fill=\"#f59e0b\"/><text x=\"180\" y=\"30\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#111\">发现拖延</text><rect x=\"10\" y=\"70\" width=\"78\" height=\"46\" rx=\"10\" fill=\"rgba(255,255,255,.03)\" stroke=\"#22d3ee\"/><text x=\"49\" y=\"98\" text-anchor=\"middle\" font-size=\"12\" fill=\"#d8dee9\">比实际计划</text><line x1=\"180\" y1=\"42\" x2=\"49\" y2=\"68\" stroke=\"#22d3ee\" stroke-width=\"1.5\"/><rect x=\"96\" y=\"70\" width=\"78\" height=\"46\" rx=\"10\" fill=\"rgba(255,255,255,.03)\" stroke=\"#a78bfa\"/><text x=\"135\" y=\"98\" text-anchor=\"middle\" font-size=\"12\" fill=\"#d8dee9\">是关键吗</text><line x1=\"180\" y1=\"42\" x2=\"135\" y2=\"68\" stroke=\"#a78bfa\" stroke-width=\"1.5\"/><rect x=\"182\" y=\"70\" width=\"78\" height=\"46\" rx=\"10\" fill=\"rgba(255,255,255,.03)\" stroke=\"#34d399\"/><text x=\"221\" y=\"98\" text-anchor=\"middle\" font-size=\"12\" fill=\"#d8dee9\">超总时差吗</text><line x1=\"180\" y1=\"42\" x2=\"221\" y2=\"68\" stroke=\"#34d399\" stroke-width=\"1.5\"/><rect x=\"268\" y=\"70\" width=\"78\" height=\"46\" rx=\"10\" fill=\"rgba(255,255,255,.03)\" stroke=\"#f87171\"/><text x=\"307\" y=\"98\" text-anchor=\"middle\" font-size=\"12\" fill=\"#d8dee9\">决定追不追</text><line x1=\"180\" y1=\"42\" x2=\"307\" y2=\"68\" stroke=\"#f87171\" stroke-width=\"1.5\"/></svg>"
+   },
+   {
+    "heading": "本讲思维导图",
+    "body": "",
+    "mnemonic": "",
+    "mindmap": "",
+    "svg": "<svg viewBox=\"0 0 360 300\"><path d=\"M105 150 C 150 150, 150 35, 195 35\" fill=\"none\" stroke=\"#22d3ee\" stroke-width=\"2\"/><rect x=\"195\" y=\"13\" width=\"160\" height=\"44\" rx=\"10\" fill=\"rgba(255,255,255,.03)\" stroke=\"#22d3ee\"/><text x=\"207\" y=\"32\" font-size=\"13\" font-weight=\"700\" fill=\"#22d3ee\">查偏差</text><text x=\"207\" y=\"49\" font-size=\"10.5\" fill=\"#d8dee9\">实际 vs 计划</text><path d=\"M105 150 C 150 150, 150 95, 195 95\" fill=\"none\" stroke=\"#a78bfa\" stroke-width=\"2\"/><rect x=\"195\" y=\"73\" width=\"160\" height=\"44\" rx=\"10\" fill=\"rgba(255,255,255,.03)\" stroke=\"#a78bfa\"/><text x=\"207\" y=\"92\" font-size=\"13\" font-weight=\"700\" fill=\"#a78bfa\">看关键</text><text x=\"207\" y=\"109\" font-size=\"10.5\" fill=\"#d8dee9\">只动关键工作</text><path d=\"M105 150 C 150 150, 150 155, 195 155\" fill=\"none\" stroke=\"#34d399\" stroke-width=\"2\"/><rect x=\"195\" y=\"133\" width=\"160\" height=\"44\" rx=\"10\" fill=\"rgba(255,255,255,.03)\" stroke=\"#34d399\"/><text x=\"207\" y=\"152\" font-size=\"13\" font-weight=\"700\" fill=\"#34d399\">压工期</text><text x=\"207\" y=\"169\" font-size=\"10.5\" fill=\"#d8dee9\">加资源/改顺序</text><path d=\"M105 150 C 150 150, 150 215, 195 215\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"2\"/><rect x=\"195\" y=\"193\" width=\"160\" height=\"44\" rx=\"10\" fill=\"rgba(255,255,255,.03)\" stroke=\"#fbbf24\"/><text x=\"207\" y=\"212\" font-size=\"13\" font-weight=\"700\" fill=\"#fbbf24\">守底线</text><text x=\"207\" y=\"229\" font-size=\"10.5\" fill=\"#d8dee9\">质量安全不降</text><path d=\"M105 150 C 150 150, 150 275, 195 275\" fill=\"none\" stroke=\"#f87171\" stroke-width=\"2\"/><rect x=\"195\" y=\"253\" width=\"160\" height=\"44\" rx=\"10\" fill=\"rgba(255,255,255,.03)\" stroke=\"#f87171\"/><text x=\"207\" y=\"272\" font-size=\"13\" font-weight=\"700\" fill=\"#f87171\">重算图</text><text x=\"207\" y=\"289\" font-size=\"10.5\" fill=\"#d8dee9\">关键线路会变</text><rect x=\"5\" y=\"124\" width=\"100\" height=\"52\" rx=\"14\" fill=\"#f59e0b\"/><text x=\"55\" y=\"148\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#111\">工期优化</text><text x=\"55\" y=\"166\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"800\" fill=\"#111\">进度调整</text></svg>"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "id": "q1",
+   "kind": "vocab_quiz",
+   "category": "英语抽考·欠账清账+回访【依据】英语·词汇",
+   "prompt": "写出下列5个单词的中文释义",
+   "items": [
+    "permit",
+    "quality",
+    "range",
+    "tend",
+    "factor"
+   ]
+  },
+  {
+   "id": "q2",
+   "kind": "choice",
+   "category": "新题·今晚知识点【依据】工管·进度管理（工期优化）·单选·待官方大纲",
+   "prompt": "要把总工期压短，应当优先压缩（ ）",
+   "options": [
+    "非关键工作",
+    "关键工作",
+    "总时差最大的工作",
+    "持续时间最短的工作"
+   ]
+  },
+  {
+   "id": "q3",
+   "kind": "choice",
+   "category": "新题·今晚知识点【依据】工管·进度管理（工期优化）·单选·待官方大纲",
+   "prompt": "压缩关键工作时，优先选择的对象是（ ）",
+   "options": [
+    "压缩一天增加费用最少的关键工作",
+    "压缩一天增加费用最多的关键工作",
+    "人数最多的关键工作",
+    "最先开始的关键工作"
+   ]
+  },
+  {
+   "id": "q4",
+   "kind": "calc",
+   "category": "新题·今晚知识点【依据】工管·进度管理·计算（双代号网络图）·待官方大纲",
+   "prompt": "某网络计划：A持续4天、B持续3天，A与B同时开始；C持续5天，在A完成后开始；D持续2天，在B完成后开始；E持续3天，在C、D都完成后开始。求计算工期、关键线路，以及B的总时差。"
+  },
+  {
+   "id": "q5",
+   "kind": "choice",
+   "category": "新题·今晚知识点【依据】工管·进度管理（进度调整）·单选·待官方大纲",
+   "prompt": "某非关键工作拖延2天，它的总时差为3天，则总工期（ ）",
+   "options": [
+    "拖延2天",
+    "拖延1天",
+    "不受影响",
+    "拖延3天"
+   ]
+  },
+  {
+   "id": "q6",
+   "kind": "choice",
+   "category": "英语·今晚单词【依据】英语·词汇",
+   "prompt": "今晚单词 gradual 在句子“There was a gradual improvement.”中的意思是（ ）",
+   "options": [
+    "突然的",
+    "逐渐的",
+    "频繁的",
+    "平衡的"
+   ]
+  },
+  {
+   "id": "q7",
+   "kind": "short",
+   "category": "复习题·管理学真题名解45池头号（2001–2023年间约考10次，档案口径，具体年份待核对）【依据】管理学·控制·名解",
+   "prompt": "名词解释：同期控制。写出定义，并写1–2个要点。"
+  },
+  {
+   "id": "q8",
+   "kind": "short",
+   "category": "复习题·第2讲干系人与项目经理（顽固错点回访）【依据】工管·组织与项目经理·问答·待官方大纲",
+   "prompt": "项目经理的三重角色是哪三个？"
+  }
+ ]
+}
