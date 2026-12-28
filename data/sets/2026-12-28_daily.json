@@ -183,13 +183,13 @@
    "id": "q1",
    "kind": "vocab_quiz",
    "category": "英语抽考·欠账清账+回访【依据】英语·词汇",
-   "prompt": "写出下列5个单词的中文释义",
+   "prompt": "写出下列5个今晚单词的中文释义",
    "items": [
-    "permit",
-    "quality",
-    "range",
-    "tend",
-    "factor"
+    "balance",
+    "distance",
+    "frequent",
+    "income",
+    "knowledge"
    ]
   },
   {
