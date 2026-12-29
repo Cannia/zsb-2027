@@ -1,0 +1,281 @@
+{
+ "set_id": "2026-12-29_daily",
+ "title": "第13讲·资源优化与费用优化",
+ "date": "2026-12-29",
+ "status": "pending",
+ "study": {
+  "vocab": [
+   {
+    "word": "benefit",
+    "phonetic": "/ˈbenɪfɪt/",
+    "mnemonic": "bene（好）+fit（做）→做出来的好事→好处",
+    "sentence": "Reading brings great benefit to students.",
+    "pos": "n.",
+    "sentence_cn": "阅读给学生带来很大好处。",
+    "meanings": [
+     {
+      "pos": "n.",
+      "cn": "好处；利益"
+     },
+     {
+      "pos": "v.",
+      "cn": "有益于；受益"
+     }
+    ]
+   },
+   {
+    "word": "challenge",
+    "phonetic": "/ˈtʃælɪndʒ/",
+    "mnemonic": "联想：查（cha）了又查的难关→挑战",
+    "sentence": "This exam is a big challenge for me.",
+    "pos": "n.",
+    "sentence_cn": "这次考试对我来说是个大挑战。",
+    "meanings": [
+     {
+      "pos": "n.",
+      "cn": "挑战"
+     },
+     {
+      "pos": "v.",
+      "cn": "向……挑战"
+     }
+    ]
+   },
+   {
+    "word": "demand",
+    "phonetic": "/dɪˈmɑːnd/",
+    "mnemonic": "de（加强）+mand（命令，如 command 命令）→强令要→要求；需求",
+    "sentence": "The demand for houses is rising.",
+    "pos": "n.",
+    "sentence_cn": "对住房的需求在上升。",
+    "meanings": [
+     {
+      "pos": "n.",
+      "cn": "需求；要求"
+     },
+     {
+      "pos": "v.",
+      "cn": "要求；需要"
+     }
+    ]
+   },
+   {
+    "word": "environment",
+    "phonetic": "/ɪnˈvaɪrənmənt/",
+    "mnemonic": "environ（周围）+ment（名词后缀）→周围的一切→环境",
+    "sentence": "We should protect the environment.",
+    "pos": "n.",
+    "sentence_cn": "我们应该保护环境。",
+    "meanings": [
+     {
+      "pos": "n.",
+      "cn": "环境"
+     }
+    ]
+   },
+   {
+    "word": "function",
+    "phonetic": "/ˈfʌŋkʃn/",
+    "mnemonic": "funct（做，如 factory 工厂做东西）+ion→起的作用→功能",
+    "sentence": "The function of the heart is to pump blood.",
+    "pos": "n.",
+    "sentence_cn": "心脏的功能是输送血液。",
+    "meanings": [
+     {
+      "pos": "n.",
+      "cn": "功能；作用"
+     },
+     {
+      "pos": "v.",
+      "cn": "起作用；运转"
+     }
+    ]
+   },
+   {
+    "word": "government",
+    "phonetic": "/ˈɡʌvənmənt/",
+    "mnemonic": "govern（统治；管理）+ment→管理国家的人→政府",
+    "sentence": "The government built a new school here.",
+    "pos": "n.",
+    "sentence_cn": "政府在这里建了一所新学校。",
+    "meanings": [
+     {
+      "pos": "n.",
+      "cn": "政府"
+     }
+    ]
+   },
+   {
+    "word": "industry",
+    "phonetic": "/ˈɪndəstri/",
+    "mnemonic": "联想：in（里）+dust（灰尘）+ry→工厂里灰尘飞扬→工业",
+    "sentence": "The car industry is growing fast.",
+    "pos": "n.",
+    "sentence_cn": "汽车工业发展很快。",
+    "meanings": [
+     {
+      "pos": "n.",
+      "cn": "工业；行业"
+     }
+    ]
+   },
+   {
+    "word": "method",
+    "phonetic": "/ˈmeθəd/",
+    "mnemonic": "meth（沿着）+od（道路）→沿着一条路走→方法",
+    "sentence": "This method saves a lot of time.",
+    "pos": "n.",
+    "sentence_cn": "这个方法节省很多时间。",
+    "meanings": [
+     {
+      "pos": "n.",
+      "cn": "方法"
+     }
+    ]
+   },
+   {
+    "word": "opportunity",
+    "phonetic": "/ˌɒpəˈtjuːnəti/",
+    "mnemonic": "op（向）+port（港口）+unity→船靠港的时机→机会",
+    "sentence": "Do not miss this opportunity.",
+    "pos": "n.",
+    "sentence_cn": "不要错过这个机会。",
+    "meanings": [
+     {
+      "pos": "n.",
+      "cn": "机会"
+     }
+    ]
+   },
+   {
+    "word": "resource",
+    "phonetic": "/rɪˈsɔːs/",
+    "mnemonic": "re（再）+source（源头）→能反复用的源头→资源",
+    "sentence": "Water is an important resource.",
+    "pos": "n.",
+    "sentence_cn": "水是一种重要资源。",
+    "meanings": [
+     {
+      "pos": "n.",
+      "cn": "资源"
+     }
+    ]
+   }
+  ],
+  "lecture_blocks": [
+   {
+    "heading": "先说人话：资源优化是排人手和设备",
+    "body": "🔴 **资源优化**就是大白话的「排班」：工期排好了，但人手、塔吊这类**资源**（resource，今晚单词，就是干活要用到的人和设备）可能不够用，或者某几天挤成一团、某几天闲着。好比两个工地共用一台塔吊，同一天都想吊东西就得排队。两种排法：**资源有限、工期最短**——人手设备就这么多，在这个前提下把工期压到最短；**工期固定、资源均衡**——完工日期不动，把每天的人手用量排得尽量平稳，别忽多忽少。排的手法是挪动**非关键工作**的开工时间：它本来就有总时差这个富余，晚几天开工不耽误总工期，正好把高峰填到低谷。🔴 **关键工作优先保证资源**，它一停总工期就拖。",
+    "mnemonic": "资源优化排人手：关键先保，非关键挪时差填高峰",
+    "svg": "<svg viewBox=\"0 0 360 170\"><text x=\"90\" y=\"18\" text-anchor=\"middle\" font-size=\"13\" fill=\"#f87171\" font-weight=\"bold\">优化前：人手忽多忽少</text><rect x=\"30\" y=\"90\" width=\"35\" height=\"50\" fill=\"#64748b\"/><rect x=\"70\" y=\"40\" width=\"35\" height=\"100\" fill=\"#ef4444\"/><rect x=\"110\" y=\"100\" width=\"35\" height=\"40\" fill=\"#64748b\"/><line x1=\"20\" y1=\"140\" x2=\"160\" y2=\"140\" stroke=\"#94a3b8\"/><text x=\"87\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" fill=\"#f87171\">高峰</text><line x1=\"165\" y1=\"90\" x2=\"205\" y2=\"90\" stroke=\"#22d3ee\" stroke-width=\"2\"/><path d=\"M205 90 l-7 -4 M205 90 l-7 4\" stroke=\"#22d3ee\" stroke-width=\"2\" fill=\"none\"/><text x=\"290\" y=\"18\" text-anchor=\"middle\" font-size=\"13\" fill=\"#34d399\" font-weight=\"bold\">优化后：用量平稳</text><rect x=\"225\" y=\"70\" width=\"35\" height=\"70\" fill=\"#10b981\"/><rect x=\"265\" y=\"70\" width=\"35\" height=\"70\" fill=\"#10b981\"/><rect x=\"305\" y=\"70\" width=\"35\" height=\"70\" fill=\"#10b981\"/><line x1=\"215\" y1=\"140\" x2=\"350\" y2=\"140\" stroke=\"#94a3b8\"/><text x=\"180\" y=\"163\" text-anchor=\"middle\" font-size=\"12\" fill=\"#cbd5e1\">靠挪动非关键工作的开工时间，把高峰填到低谷</text></svg>"
+   },
+   {
+    "heading": "费用优化：工期和钱怎么权衡",
+    "body": "先分清两种钱。**直接费**是直接花在干活上的钱：工人工资、材料、机械台班费；赶工要加人加班，🔴 **工期越短，直接费越高**。**间接费**是跟天数挂钩的开销：管理人员工资、临时设施租金、水电费；🔴 **工期拖得越长，间接费越高**。把两种钱加起来画成曲线，总费用是一条先降后升的弯线，**最低点对应的工期就是费用最省的工期**，找这个点就叫费用优化。压缩时还是昨晚那句平实话：优先压缩关键工作中赶工费用最低的，一天一天压，压到总费用开始回升就停。",
+    "mnemonic": "直接费怕赶、间接费怕拖，总费用最低点最省",
+    "svg": "<svg viewBox=\"0 0 360 190\"><line x1=\"45\" y1=\"15\" x2=\"45\" y2=\"155\" stroke=\"#94a3b8\"/><line x1=\"45\" y1=\"155\" x2=\"340\" y2=\"155\" stroke=\"#94a3b8\"/><text x=\"30\" y=\"30\" font-size=\"12\" fill=\"#cbd5e1\">费用</text><text x=\"300\" y=\"175\" font-size=\"12\" fill=\"#cbd5e1\">工期 →</text><path d=\"M60 45 Q 180 130 330 140\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"3\"/><text x=\"70\" y=\"40\" font-size=\"13\" fill=\"#fbbf24\" font-weight=\"bold\">直接费</text><path d=\"M60 140 Q 200 120 330 40\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"3\"/><text x=\"285\" y=\"35\" font-size=\"13\" fill=\"#38bdf8\" font-weight=\"bold\">间接费</text><path d=\"M60 70 Q 195 165 330 75\" fill=\"none\" stroke=\"#34d399\" stroke-width=\"3\"/><circle cx=\"195\" cy=\"128\" r=\"6\" fill=\"#ef4444\"/><text x=\"195\" y=\"152\" text-anchor=\"middle\" font-size=\"12\" fill=\"#f87171\" font-weight=\"bold\">总费用最低点</text><text x=\"180\" y=\"186\" text-anchor=\"middle\" font-size=\"12\" fill=\"#cbd5e1\">工期越短直接费越高，工期越长间接费越高</text></svg>"
+   },
+   {
+    "heading": "三大优化别串台",
+    "body": "网络计划优化一共三兄弟，各管一件事：**工期优化**管时间，工期太长就压关键工作；**费用优化**管钱，找总费用最低的工期；**资源优化**管人手设备，排得够用又平稳。🔴 两条红线：优化不能牺牲**质量和安全**；每压缩一次，关键线路可能换人，**压缩后必须重新计算**，不能拿旧的关键线路继续压。画面记：压时间、找低价、排资源，三兄弟各拿一样工具。",
+    "mnemonic": "压时间、找低价、排资源；质量安全不让步",
+    "svg": "<svg viewBox=\"0 0 360 150\"><rect x=\"125\" y=\"5\" width=\"110\" height=\"34\" rx=\"10\" fill=\"#f59e0b\"/><text x=\"180.0\" y=\"27.04\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1f2937\" font-weight=\"bold\">网络计划优化</text><path d=\"M150 39 C 110 60, 70 60, 62 82\" fill=\"none\" stroke=\"#22d3ee\" stroke-width=\"2\"/><path d=\"M180 39 L180 82\" fill=\"none\" stroke=\"#a78bfa\" stroke-width=\"2\"/><path d=\"M210 39 C 250 60, 290 60, 298 82\" fill=\"none\" stroke=\"#34d399\" stroke-width=\"2\"/><rect x=\"8\" y=\"84\" width=\"108\" height=\"40\" rx=\"10\" fill=\"#0891b2\"/><text x=\"62.0\" y=\"109.04\" text-anchor=\"middle\" font-size=\"14\" fill=\"#fff\" font-weight=\"bold\">工期优化</text><rect x=\"126\" y=\"84\" width=\"108\" height=\"40\" rx=\"10\" fill=\"#7c3aed\"/><text x=\"180.0\" y=\"109.04\" text-anchor=\"middle\" font-size=\"14\" fill=\"#fff\" font-weight=\"bold\">费用优化</text><rect x=\"244\" y=\"84\" width=\"108\" height=\"40\" rx=\"10\" fill=\"#059669\"/><text x=\"298.0\" y=\"109.04\" text-anchor=\"middle\" font-size=\"14\" fill=\"#fff\" font-weight=\"bold\">资源优化</text><text x=\"62\" y=\"140\" text-anchor=\"middle\" font-size=\"12\" fill=\"#cbd5e1\">压时间</text><text x=\"180\" y=\"140\" text-anchor=\"middle\" font-size=\"12\" fill=\"#cbd5e1\">找最低总价</text><text x=\"298\" y=\"140\" text-anchor=\"middle\" font-size=\"12\" fill=\"#cbd5e1\">排人手设备</text></svg>"
+   },
+   {
+    "heading": "本讲思维导图",
+    "body": "",
+    "mnemonic": "",
+    "mindmap": "",
+    "svg": "<svg viewBox=\"0 0 360 300\"><path d=\"M105 150 C 150 150, 150 40, 195 40\" fill=\"none\" stroke=\"#22d3ee\" stroke-width=\"2\"/><path d=\"M105 150 C 150 150, 150 115, 195 115\" fill=\"none\" stroke=\"#a78bfa\" stroke-width=\"2\"/><path d=\"M105 150 C 150 150, 150 190, 195 190\" fill=\"none\" stroke=\"#34d399\" stroke-width=\"2\"/><path d=\"M105 150 C 150 150, 150 262, 195 262\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"2\"/><rect x=\"8\" y=\"128\" width=\"98\" height=\"44\" rx=\"10\" fill=\"#f59e0b\"/><text x=\"57.0\" y=\"155.4\" text-anchor=\"middle\" font-size=\"15\" fill=\"#1f2937\" font-weight=\"bold\">第13讲</text><rect x=\"196\" y=\"18\" width=\"156\" height=\"44\" rx=\"10\" fill=\"#0891b2\"/><text x=\"274.0\" y=\"45.04\" text-anchor=\"middle\" font-size=\"14\" fill=\"#fff\" font-weight=\"bold\">资源优化</text><text x=\"274\" y=\"78\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#cbd5e1\">资源有限工期最短 / 工期固定资源均衡</text><rect x=\"196\" y=\"93\" width=\"156\" height=\"44\" rx=\"10\" fill=\"#7c3aed\"/><text x=\"274.0\" y=\"120.04\" text-anchor=\"middle\" font-size=\"14\" fill=\"#fff\" font-weight=\"bold\">费用优化</text><text x=\"274\" y=\"153\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#cbd5e1\">直接费↑ 间接费↓ 总费用最低点</text><rect x=\"196\" y=\"168\" width=\"156\" height=\"44\" rx=\"10\" fill=\"#059669\"/><text x=\"274.0\" y=\"195.04\" text-anchor=\"middle\" font-size=\"14\" fill=\"#fff\" font-weight=\"bold\">三大优化分工</text><text x=\"274\" y=\"228\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#cbd5e1\">压时间 / 找低价 / 排资源</text><rect x=\"196\" y=\"240\" width=\"156\" height=\"44\" rx=\"10\" fill=\"#b45309\"/><text x=\"274.0\" y=\"267.04\" text-anchor=\"middle\" font-size=\"14\" fill=\"#fff\" font-weight=\"bold\">红线</text><text x=\"274\" y=\"298\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#cbd5e1\">质量安全不让步，压缩后重算关键线路</text></svg>"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "id": "q1",
+   "kind": "vocab_quiz",
+   "category": "英语抽考·今晚新词【依据】英语·词汇",
+   "prompt": "写出下列5个今晚单词的中文释义",
+   "items": [
+    "benefit",
+    "demand",
+    "function",
+    "opportunity",
+    "resource"
+   ]
+  },
+  {
+   "id": "q2",
+   "kind": "choice",
+   "category": "新题·今晚知识点【依据】工管·进度管理（资源优化）·单选·待官方大纲",
+   "prompt": "工期固定、资源均衡这种优化，目的是（ ）",
+   "options": [
+    "使每天的资源用量尽量平稳",
+    "把总工期压到最短",
+    "减少工作的数量",
+    "取消关键工作"
+   ]
+  },
+  {
+   "id": "q3",
+   "kind": "choice",
+   "category": "新题·今晚知识点【依据】工管·进度管理（费用优化）·单选·待官方大纲",
+   "prompt": "把工期压缩变短时，直接费和间接费的变化是（ ）",
+   "options": [
+    "直接费减少，间接费增加",
+    "直接费增加，间接费减少",
+    "两种费用都减少",
+    "两种费用都增加"
+   ]
+  },
+  {
+   "id": "q4",
+   "kind": "calc",
+   "category": "新题·今晚知识点【依据】工管·进度管理·计算（双代号网络图）·待官方大纲",
+   "prompt": "看图计算：箭线上的数字是这项工作要做的天数。求计算工期、关键线路，并求工作D的总时差。",
+   "svg": "<svg viewBox=\"0 0 360 180\"><line x1=\"47\" y1=\"45\" x2=\"103\" y2=\"45\" stroke=\"#e2e8f0\" stroke-width=\"2\"/><path d=\"M103 45 l-8 -4 M103 45 l-8 4\" stroke=\"#e2e8f0\" stroke-width=\"2\" fill=\"none\"/><text x=\"75.0\" y=\"34\" text-anchor=\"middle\" font-size=\"14\" fill=\"#fbbf24\" font-weight=\"bold\">A · 3天</text><line x1=\"137\" y1=\"45\" x2=\"243\" y2=\"45\" stroke=\"#e2e8f0\" stroke-width=\"2\"/><path d=\"M243 45 l-8 -4 M243 45 l-8 4\" stroke=\"#e2e8f0\" stroke-width=\"2\" fill=\"none\"/><text x=\"190.0\" y=\"34\" text-anchor=\"middle\" font-size=\"14\" fill=\"#fbbf24\" font-weight=\"bold\">C · 6天</text><line x1=\"47\" y1=\"135\" x2=\"103\" y2=\"135\" stroke=\"#e2e8f0\" stroke-width=\"2\"/><path d=\"M103 135 l-8 -4 M103 135 l-8 4\" stroke=\"#e2e8f0\" stroke-width=\"2\" fill=\"none\"/><text x=\"75.0\" y=\"124\" text-anchor=\"middle\" font-size=\"14\" fill=\"#fbbf24\" font-weight=\"bold\">B · 4天</text><line x1=\"137\" y1=\"135\" x2=\"243\" y2=\"90\" stroke=\"#e2e8f0\" stroke-width=\"2\"/><path d=\"M243 90 l-8 -4 M243 90 l-8 4\" stroke=\"#e2e8f0\" stroke-width=\"2\" fill=\"none\"/><text x=\"190.0\" y=\"128\" text-anchor=\"middle\" font-size=\"14\" fill=\"#fbbf24\" font-weight=\"bold\">D · 3天</text><line x1=\"277\" y1=\"80\" x2=\"313\" y2=\"80\" stroke=\"#e2e8f0\" stroke-width=\"2\"/><path d=\"M313 80 l-8 -4 M313 80 l-8 4\" stroke=\"#e2e8f0\" stroke-width=\"2\" fill=\"none\"/><text x=\"295.0\" y=\"68\" text-anchor=\"middle\" font-size=\"14\" fill=\"#fbbf24\" font-weight=\"bold\">E · 2天</text><circle cx=\"30\" cy=\"45\" r=\"17\" fill=\"#1e293b\" stroke=\"#e2e8f0\" stroke-width=\"2\"/><text x=\"30\" y=\"50\" text-anchor=\"middle\" font-size=\"14\" fill=\"#fff\" font-weight=\"bold\">1</text><circle cx=\"120\" cy=\"45\" r=\"17\" fill=\"#1e293b\" stroke=\"#e2e8f0\" stroke-width=\"2\"/><text x=\"120\" y=\"50\" text-anchor=\"middle\" font-size=\"14\" fill=\"#fff\" font-weight=\"bold\">2</text><circle cx=\"260\" cy=\"80\" r=\"17\" fill=\"#1e293b\" stroke=\"#e2e8f0\" stroke-width=\"2\"/><text x=\"260\" y=\"85\" text-anchor=\"middle\" font-size=\"14\" fill=\"#fff\" font-weight=\"bold\">4</text><circle cx=\"120\" cy=\"135\" r=\"17\" fill=\"#1e293b\" stroke=\"#e2e8f0\" stroke-width=\"2\"/><text x=\"120\" y=\"140\" text-anchor=\"middle\" font-size=\"14\" fill=\"#fff\" font-weight=\"bold\">3</text><circle cx=\"330\" cy=\"80\" r=\"17\" fill=\"#1e293b\" stroke=\"#e2e8f0\" stroke-width=\"2\"/><text x=\"330\" y=\"85\" text-anchor=\"middle\" font-size=\"14\" fill=\"#fff\" font-weight=\"bold\">5</text><text x=\"180\" y=\"172\" text-anchor=\"middle\" font-size=\"12\" fill=\"#cbd5e1\">箭线上的数字是这项工作要做的天数</text></svg>"
+  },
+  {
+   "id": "q5",
+   "kind": "choice",
+   "category": "新题·今晚知识点【依据】工管·进度管理（工期优化）·单选·待官方大纲",
+   "prompt": "压缩一次工期之后，为什么要重新计算关键线路？（ ）",
+   "options": [
+    "因为关键线路可能已经变成另一条",
+    "因为工作数量变多了",
+    "因为总时差全部变成零",
+    "因为不用再算了"
+   ]
+  },
+  {
+   "id": "q6",
+   "kind": "choice",
+   "category": "新题·英语今晚单词【依据】英语·词汇",
+   "prompt": "今晚单词 opportunity 在句子“Do not miss this opportunity.”中的意思是（ ）",
+   "options": [
+    "资源",
+    "机会",
+    "方法",
+    "挑战"
+   ]
+  },
+  {
+   "id": "q7",
+   "kind": "term",
+   "category": "复习题·管理学真题名解45池头号（2001–2023年间约考10次，档案口径，具体年份待核对）【依据】管理学·控制·名解",
+   "prompt": "名词解释：同期控制。写出定义，并写1–2个要点。"
+  },
+  {
+   "id": "q8",
+   "kind": "choice",
+   "category": "复习题·第2讲干系人与项目经理（顽固错点回访）【依据】工管·组织与项目经理·单选·待官方大纲",
+   "prompt": "项目经理的三重角色是下列哪一组？（ ）",
+   "options": [
+    "领导者、协调者、激励者",
+    "指挥者、协调者、决策者",
+    "领导者、协调者、决策者",
+    "领导者、激励者、决策者"
+   ]
+  }
+ ]
+}

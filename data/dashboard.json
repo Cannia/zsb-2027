@@ -1,11 +1,19 @@
 {
- "updated_at": "2026-12-28 21:40",
+ "updated_at": "2026-12-29 21:40",
  "milestones": {
   "prereg_start": "2027-01-12",
   "pay_deadline": "2027-01-23",
   "exam_date": "2027-03-27"
  },
  "pending_sets": [
+  {
+   "set_id": "2026-12-29_daily",
+   "title": "第13讲·资源优化与费用优化",
+   "date": "2026-12-29",
+   "type": "lecture",
+   "question_count": 8,
+   "tag": "今日新套"
+  },
   {
    "set_id": "2026-12-26_lec9",
    "title": "第9讲·生产要素管理",
