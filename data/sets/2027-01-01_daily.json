@@ -1,0 +1,273 @@
+{
+ "set_id": "2027-01-01_daily",
+ "title": "第15讲·成本管理六步与成本控制",
+ "date": "2027-01-01",
+ "status": "pending",
+ "study": {
+  "vocab": [
+   {
+    "word": "capable",
+    "phonetic": "/ˈkeɪpəbl/",
+    "mnemonic": "cap（拿、抓）+able（能……的）→能抓住、能胜任→有能力的",
+    "sentence": "She is capable of finishing the work on time.",
+    "pos": "adj.",
+    "sentence_cn": "她有能力按时完成这项工作。",
+    "meanings": [
+     {
+      "pos": "adj.",
+      "cn": "有能力的；能胜任的"
+     }
+    ]
+   },
+   {
+    "word": "document",
+    "phonetic": "/ˈdɒkjumənt/",
+    "mnemonic": "doc（教、证明，如 doctor）+ument→用来证明的纸→文件",
+    "sentence": "Please read the document carefully before signing.",
+    "pos": "n.",
+    "sentence_cn": "签字前请仔细阅读这份文件。",
+    "meanings": [
+     {
+      "pos": "n.",
+      "cn": "文件；文档"
+     },
+     {
+      "pos": "v.",
+      "cn": "记录；记载"
+     }
+    ]
+   },
+   {
+    "word": "essential",
+    "phonetic": "/ɪˈsenʃl/",
+    "mnemonic": "essence（本质）+ial→本质上少不了的→必不可少的",
+    "sentence": "Water is essential for life.",
+    "pos": "adj.",
+    "sentence_cn": "水对生命必不可少。",
+    "meanings": [
+     {
+      "pos": "adj.",
+      "cn": "必不可少的；本质的"
+     }
+    ]
+   },
+   {
+    "word": "flexible",
+    "phonetic": "/ˈfleksəbl/",
+    "mnemonic": "flex（弯曲）+ible（能……的）→能弯的→灵活的",
+    "sentence": "Our working hours are flexible.",
+    "pos": "adj.",
+    "sentence_cn": "我们的工作时间很灵活。",
+    "meanings": [
+     {
+      "pos": "adj.",
+      "cn": "灵活的；可变通的"
+     }
+    ]
+   },
+   {
+    "word": "generate",
+    "phonetic": "/ˈdʒenəreɪt/",
+    "mnemonic": "gener（产生，如 generation 一代）+ate→产生出来→生成",
+    "sentence": "The new plan will generate more income.",
+    "pos": "v.",
+    "sentence_cn": "新计划将产生更多收入。",
+    "meanings": [
+     {
+      "pos": "v.",
+      "cn": "产生；生成"
+     }
+    ]
+   },
+   {
+    "word": "illustrate",
+    "phonetic": "/ˈɪləstreɪt/",
+    "mnemonic": "il（使）+lustr（光亮，如 illustrate 照亮）+ate→照亮让人看清→说明；图解",
+    "sentence": "He used examples to illustrate his point.",
+    "pos": "v.",
+    "sentence_cn": "他用例子来说明他的观点。",
+    "meanings": [
+     {
+      "pos": "v.",
+      "cn": "说明；阐明；给……配图"
+     }
+    ]
+   },
+   {
+    "word": "observe",
+    "phonetic": "/əbˈzɜːv/",
+    "mnemonic": "ob（朝向）+serve（看守）→盯着看→观察；遵守",
+    "sentence": "We must observe the rules.",
+    "pos": "v.",
+    "sentence_cn": "我们必须遵守规则。",
+    "meanings": [
+     {
+      "pos": "v.",
+      "cn": "观察；注意到"
+     },
+     {
+      "pos": "v.",
+      "cn": "遵守"
+     }
+    ]
+   },
+   {
+    "word": "principle",
+    "phonetic": "/ˈprɪnsəpl/",
+    "mnemonic": "princ（首要的，如 principal 主要的）+iple→最首要的规矩→原则",
+    "sentence": "Honesty is an important principle in business.",
+    "pos": "n.",
+    "sentence_cn": "诚信是经商的一项重要原则。",
+    "meanings": [
+     {
+      "pos": "n.",
+      "cn": "原则；原理"
+     }
+    ]
+   },
+   {
+    "word": "specific",
+    "phonetic": "/spəˈsɪfɪk/",
+    "mnemonic": "speci（种类，如 species 物种）+fic（做）→指明是哪一种的→具体的；特定的",
+    "sentence": "Can you give a specific example?",
+    "pos": "adj.",
+    "sentence_cn": "你能举一个具体的例子吗？",
+    "meanings": [
+     {
+      "pos": "adj.",
+      "cn": "具体的；特定的"
+     }
+    ]
+   },
+   {
+    "word": "traditional",
+    "phonetic": "/trəˈdɪʃənl/",
+    "mnemonic": "tradition（传统）+al→传统的",
+    "sentence": "People wear traditional clothes during the festival.",
+    "pos": "adj.",
+    "sentence_cn": "节日期间人们穿传统服装。",
+    "meanings": [
+     {
+      "pos": "adj.",
+      "cn": "传统的"
+     }
+    ]
+   }
+  ],
+  "lecture_blocks": [
+   {
+    "heading": "先说人话：成本管理就是管钱别超支",
+    "body": "盖一栋楼，钱花在哪、花多少，得有人从头管到尾，这就是**成本管理**（就是管项目花钱这件事）。它一共六步，口诀 🔴 **测划控算析考**：**测**是成本测算（开工前先估算大概要花多少），**划**是成本计划（定下打算花多少），**控**是成本控制（干活时盯着别超），**算**是成本核算（算清实际花了多少），**析**是成本分析（看看为什么超了或省了），**考**是成本考核（按结果奖惩）。",
+    "mnemonic": "测划控算析考：先估、定计划、边干边管、算实际、找原因、奖惩",
+    "svg": "<svg viewBox=\"0 0 360 170\"><rect x=\"8\" y=\"60\" width=\"72\" height=\"44\" rx=\"10\" fill=\"#0891b2\"/><text x=\"44.0\" y=\"87.4\" text-anchor=\"middle\" font-size=\"15\" fill=\"#fff\" font-weight=\"bold\">测</text><line x1=\"80\" y1=\"82\" x2=\"92\" y2=\"82\" stroke=\"#94a3b8\" stroke-width=\"2\"/><path d=\"M92 82 l-7 -4 M92 82 l-7 4\" stroke=\"#94a3b8\" stroke-width=\"2\" fill=\"none\"/><rect x=\"94\" y=\"60\" width=\"72\" height=\"44\" rx=\"10\" fill=\"#7c3aed\"/><text x=\"130.0\" y=\"87.4\" text-anchor=\"middle\" font-size=\"15\" fill=\"#fff\" font-weight=\"bold\">划</text><line x1=\"166\" y1=\"82\" x2=\"178\" y2=\"82\" stroke=\"#94a3b8\" stroke-width=\"2\"/><path d=\"M178 82 l-7 -4 M178 82 l-7 4\" stroke=\"#94a3b8\" stroke-width=\"2\" fill=\"none\"/><rect x=\"180\" y=\"60\" width=\"72\" height=\"44\" rx=\"10\" fill=\"#059669\"/><text x=\"216.0\" y=\"87.4\" text-anchor=\"middle\" font-size=\"15\" fill=\"#fff\" font-weight=\"bold\">控</text><line x1=\"252\" y1=\"82\" x2=\"264\" y2=\"82\" stroke=\"#94a3b8\" stroke-width=\"2\"/><path d=\"M264 82 l-7 -4 M264 82 l-7 4\" stroke=\"#94a3b8\" stroke-width=\"2\" fill=\"none\"/><rect x=\"266\" y=\"60\" width=\"72\" height=\"44\" rx=\"10\" fill=\"#b45309\"/><text x=\"302.0\" y=\"87.4\" text-anchor=\"middle\" font-size=\"15\" fill=\"#fff\" font-weight=\"bold\">算</text><text x=\"180\" y=\"30\" text-anchor=\"middle\" font-size=\"13\" fill=\"#f87171\" font-weight=\"bold\">成本管理六步：测 划 控 算 析 考</text><text x=\"44\" y=\"130\" text-anchor=\"middle\" font-size=\"11\" fill=\"#cbd5e1\">先测算</text><text x=\"130\" y=\"130\" text-anchor=\"middle\" font-size=\"11\" fill=\"#cbd5e1\">编计划</text><text x=\"216\" y=\"130\" text-anchor=\"middle\" font-size=\"11\" fill=\"#cbd5e1\">边干边管</text><text x=\"302\" y=\"130\" text-anchor=\"middle\" font-size=\"11\" fill=\"#cbd5e1\">算实际</text><text x=\"180\" y=\"156\" text-anchor=\"middle\" font-size=\"12\" fill=\"#cbd5e1\">后面还有：析（分析偏差）→ 考（考核奖惩）</text></svg>"
+   },
+   {
+    "heading": "钱分两类：直接成本和间接成本",
+    "body": "**直接成本**（就是直接用在工程本身上的钱），比如工人的**人工费**、水泥钢筋的**材料费**、吊车挖掘机的**机械费**，能直接算到某项工程上。**间接成本**（就是为了组织施工才花的钱），比如项目管理人员的工资、办公室的水电费，没法直接算到某一面墙上。🔴 **判断口诀：能直接算到某项工程上的是直接成本，其余为组织施工花的算间接成本**。",
+    "mnemonic": "人工材料机械是直接，管理办公是间接",
+    "svg": "<svg viewBox=\"0 0 360 190\"><rect x=\"15\" y=\"55\" width=\"150\" height=\"50\" rx=\"10\" fill=\"#b91c1c\"/><text x=\"90.0\" y=\"85.4\" text-anchor=\"middle\" font-size=\"15\" fill=\"#fff\" font-weight=\"bold\">直接成本</text><rect x=\"195\" y=\"55\" width=\"150\" height=\"50\" rx=\"10\" fill=\"#0369a1\"/><text x=\"270.0\" y=\"85.4\" text-anchor=\"middle\" font-size=\"15\" fill=\"#fff\" font-weight=\"bold\">间接成本</text><text x=\"90\" y=\"130\" text-anchor=\"middle\" font-size=\"12\" fill=\"#fca5a5\">直接用在工程上</text><text x=\"90\" y=\"150\" text-anchor=\"middle\" font-size=\"12\" fill=\"#cbd5e1\">人工费 / 材料费 / 机械费</text><text x=\"270\" y=\"130\" text-anchor=\"middle\" font-size=\"12\" fill=\"#7dd3fc\">为组织施工而花</text><text x=\"270\" y=\"150\" text-anchor=\"middle\" font-size=\"12\" fill=\"#cbd5e1\">管理人员工资 / 办公费</text><text x=\"180\" y=\"30\" text-anchor=\"middle\" font-size=\"13\" fill=\"#f87171\" font-weight=\"bold\">能直接算到某项工程上 = 直接成本</text></svg>"
+   },
+   {
+    "heading": "成本计划：一把量钱的尺子",
+    "body": "**成本计划**就是开工前定好的花钱目标：整个项目打算花多少，再分到每个月、每项工作打算花多少。好比出门旅行先定预算总共五千，再分到吃、住、行各多少。🔴 **没有成本计划，后面控制就没有尺子**——不知道打算花多少，就没法判断现在花超了没有。",
+    "mnemonic": "计划定目标、分阶段，控制才有尺子",
+    "svg": "<svg viewBox=\"0 0 360 190\"><rect x=\"120\" y=\"8\" width=\"120\" height=\"40\" rx=\"10\" fill=\"#f59e0b\"/><text x=\"180.0\" y=\"33.04\" text-anchor=\"middle\" font-size=\"14\" fill=\"#1f2937\" font-weight=\"bold\">成本计划</text><line x1=\"150\" y1=\"48\" x2=\"80\" y2=\"78\" stroke=\"#22d3ee\" stroke-width=\"2\"/><path d=\"M80 78 l-7 -4 M80 78 l-7 4\" stroke=\"#22d3ee\" stroke-width=\"2\" fill=\"none\"/><line x1=\"210\" y1=\"48\" x2=\"280\" y2=\"78\" stroke=\"#a78bfa\" stroke-width=\"2\"/><path d=\"M280 78 l-7 -4 M280 78 l-7 4\" stroke=\"#a78bfa\" stroke-width=\"2\" fill=\"none\"/><rect x=\"15\" y=\"80\" width=\"140\" height=\"44\" rx=\"10\" fill=\"#0891b2\"/><text x=\"85.0\" y=\"107.04\" text-anchor=\"middle\" font-size=\"14\" fill=\"#fff\" font-weight=\"bold\">定目标</text><rect x=\"205\" y=\"80\" width=\"140\" height=\"44\" rx=\"10\" fill=\"#7c3aed\"/><text x=\"275.0\" y=\"107.04\" text-anchor=\"middle\" font-size=\"14\" fill=\"#fff\" font-weight=\"bold\">分到各阶段</text><text x=\"85\" y=\"148\" text-anchor=\"middle\" font-size=\"12\" fill=\"#cbd5e1\">整个项目打算花多少</text><text x=\"275\" y=\"148\" text-anchor=\"middle\" font-size=\"12\" fill=\"#cbd5e1\">每个月 / 每项工作花多少</text><text x=\"180\" y=\"178\" text-anchor=\"middle\" font-size=\"12\" fill=\"#f87171\" font-weight=\"bold\">没有计划，控制就没尺子</text></svg>"
+   },
+   {
+    "heading": "成本控制四原则",
+    "body": "**成本控制**（就是干活过程中盯着花钱、发现超支马上纠正）有四个原则：**全面控制**，包括全员（人人都要管，不是财务一个人的事）和全过程（从开工管到竣工）；**动态控制**（边干边检查，发现偏差马上纠，不等干完再算账）；**目标管理**（盯着成本计划这个目标管）。举个例：这个月材料费比计划超了两万，马上查是浪费还是涨价，赶紧调整后面的采购，这就是动态控制。",
+    "mnemonic": "全员全过程、边干边纠、盯着目标",
+    "svg": "<svg viewBox=\"0 0 360 190\"><rect x=\"8\" y=\"70\" width=\"76\" height=\"44\" rx=\"10\" fill=\"#0891b2\"/><text x=\"46.0\" y=\"96.68\" text-anchor=\"middle\" font-size=\"13\" fill=\"#fff\" font-weight=\"bold\">全员</text><line x1=\"84\" y1=\"92\" x2=\"96\" y2=\"92\" stroke=\"#94a3b8\" stroke-width=\"2\"/><path d=\"M96 92 l-7 -4 M96 92 l-7 4\" stroke=\"#94a3b8\" stroke-width=\"2\" fill=\"none\"/><rect x=\"98\" y=\"70\" width=\"76\" height=\"44\" rx=\"10\" fill=\"#7c3aed\"/><text x=\"136.0\" y=\"96.68\" text-anchor=\"middle\" font-size=\"13\" fill=\"#fff\" font-weight=\"bold\">全过程</text><line x1=\"174\" y1=\"92\" x2=\"186\" y2=\"92\" stroke=\"#94a3b8\" stroke-width=\"2\"/><path d=\"M186 92 l-7 -4 M186 92 l-7 4\" stroke=\"#94a3b8\" stroke-width=\"2\" fill=\"none\"/><rect x=\"188\" y=\"70\" width=\"76\" height=\"44\" rx=\"10\" fill=\"#059669\"/><text x=\"226.0\" y=\"96.68\" text-anchor=\"middle\" font-size=\"13\" fill=\"#fff\" font-weight=\"bold\">动态</text><line x1=\"264\" y1=\"92\" x2=\"276\" y2=\"92\" stroke=\"#94a3b8\" stroke-width=\"2\"/><path d=\"M276 92 l-7 -4 M276 92 l-7 4\" stroke=\"#94a3b8\" stroke-width=\"2\" fill=\"none\"/><rect x=\"278\" y=\"70\" width=\"76\" height=\"44\" rx=\"10\" fill=\"#b45309\"/><text x=\"316.0\" y=\"96.68\" text-anchor=\"middle\" font-size=\"13\" fill=\"#fff\" font-weight=\"bold\">目标</text><text x=\"180\" y=\"32\" text-anchor=\"middle\" font-size=\"13\" fill=\"#f87171\" font-weight=\"bold\">成本控制原则：人人管、从头管到尾、边干边纠</text><text x=\"46\" y=\"140\" text-anchor=\"middle\" font-size=\"11\" fill=\"#cbd5e1\">不是财务一个人的事</text><text x=\"136\" y=\"140\" text-anchor=\"middle\" font-size=\"11\" fill=\"#cbd5e1\">开工到竣工</text><text x=\"226\" y=\"140\" text-anchor=\"middle\" font-size=\"11\" fill=\"#cbd5e1\">发现超支马上纠</text><text x=\"316\" y=\"140\" text-anchor=\"middle\" font-size=\"11\" fill=\"#cbd5e1\">盯着计划目标</text></svg>"
+   },
+   {
+    "heading": "本讲思维导图",
+    "body": "",
+    "mnemonic": "",
+    "mindmap": "",
+    "svg": "<svg viewBox=\"0 0 360 300\"><path d=\"M105 150 C 150 150, 150 40, 195 40\" fill=\"none\" stroke=\"#22d3ee\" stroke-width=\"2\"/><path d=\"M105 150 C 150 150, 150 115, 195 115\" fill=\"none\" stroke=\"#a78bfa\" stroke-width=\"2\"/><path d=\"M105 150 C 150 150, 150 190, 195 190\" fill=\"none\" stroke=\"#34d399\" stroke-width=\"2\"/><path d=\"M105 150 C 150 150, 150 262, 195 262\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"2\"/><rect x=\"8\" y=\"128\" width=\"98\" height=\"44\" rx=\"10\" fill=\"#f59e0b\"/><text x=\"57.0\" y=\"155.4\" text-anchor=\"middle\" font-size=\"15\" fill=\"#1f2937\" font-weight=\"bold\">第15讲</text><rect x=\"196\" y=\"18\" width=\"156\" height=\"44\" rx=\"10\" fill=\"#0891b2\"/><text x=\"274.0\" y=\"44.68\" text-anchor=\"middle\" font-size=\"13\" fill=\"#fff\" font-weight=\"bold\">六步测划控算析考</text><text x=\"274\" y=\"78\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#cbd5e1\">测算→计划→控制→核算→分析→考核</text><rect x=\"196\" y=\"93\" width=\"156\" height=\"44\" rx=\"10\" fill=\"#7c3aed\"/><text x=\"274.0\" y=\"120.04\" text-anchor=\"middle\" font-size=\"14\" fill=\"#fff\" font-weight=\"bold\">直接与间接成本</text><text x=\"274\" y=\"153\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#cbd5e1\">人工材料机械 / 管理办公</text><rect x=\"196\" y=\"168\" width=\"156\" height=\"44\" rx=\"10\" fill=\"#059669\"/><text x=\"274.0\" y=\"195.04\" text-anchor=\"middle\" font-size=\"14\" fill=\"#fff\" font-weight=\"bold\">成本计划是尺子</text><text x=\"274\" y=\"228\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#cbd5e1\">定目标 + 分到各阶段</text><rect x=\"196\" y=\"240\" width=\"156\" height=\"44\" rx=\"10\" fill=\"#b45309\"/><text x=\"274.0\" y=\"267.04\" text-anchor=\"middle\" font-size=\"14\" fill=\"#fff\" font-weight=\"bold\">控制四原则</text><text x=\"274\" y=\"298\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#cbd5e1\">全员 / 全过程 / 动态 / 目标</text></svg>"
+   }
+  ]
+ },
+ "questions": [
+  {
+   "id": "q1",
+   "kind": "vocab_quiz",
+   "category": "英语抽考·今晚新词【依据】英语·词汇",
+   "prompt": "写出下列5个今晚单词的中文释义",
+   "items": [
+    "capable",
+    "essential",
+    "generate",
+    "observe",
+    "specific"
+   ]
+  },
+  {
+   "id": "q2",
+   "kind": "choice",
+   "category": "新题·今晚知识点【依据】工管·成本管理·单选·待官方大纲",
+   "prompt": "成本管理的六个环节，正确的顺序是（ ）",
+   "options": [
+    "测算→计划→控制→核算→分析→考核",
+    "计划→测算→核算→控制→考核→分析",
+    "控制→计划→测算→分析→核算→考核",
+    "测算→控制→计划→考核→核算→分析"
+   ]
+  },
+  {
+   "id": "q3",
+   "kind": "choice",
+   "category": "新题·今晚知识点【依据】工管·成本管理·单选·待官方大纲",
+   "prompt": "下列费用中，属于直接成本的是（ ）",
+   "options": [
+    "项目管理人员的工资",
+    "办公室的水电费",
+    "砌墙工人的工资",
+    "项目部的办公用品费"
+   ]
+  },
+  {
+   "id": "q4",
+   "kind": "calc",
+   "category": "新题·今晚知识点【依据】工管·进度管理·计算（双代号网络图）·待官方大纲",
+   "prompt": "看图计算：箭线上的数字是这项工作要做的天数。求计算工期、关键线路，并求工作C的总时差。",
+   "svg": "<svg viewBox=\"0 0 360 180\"><line x1=\"47\" y1=\"45\" x2=\"103\" y2=\"45\" stroke=\"#e2e8f0\" stroke-width=\"2\"/><path d=\"M103 45 l-7 -4 M103 45 l-7 4\" stroke=\"#e2e8f0\" stroke-width=\"2\" fill=\"none\"/><text x=\"75\" y=\"34\" text-anchor=\"middle\" font-size=\"14\" fill=\"#fbbf24\" font-weight=\"bold\">A · 2天</text><line x1=\"137\" y1=\"45\" x2=\"243\" y2=\"45\" stroke=\"#e2e8f0\" stroke-width=\"2\"/><path d=\"M243 45 l-7 -4 M243 45 l-7 4\" stroke=\"#e2e8f0\" stroke-width=\"2\" fill=\"none\"/><text x=\"190\" y=\"34\" text-anchor=\"middle\" font-size=\"14\" fill=\"#fbbf24\" font-weight=\"bold\">C · 3天</text><line x1=\"47\" y1=\"135\" x2=\"103\" y2=\"135\" stroke=\"#e2e8f0\" stroke-width=\"2\"/><path d=\"M103 135 l-7 -4 M103 135 l-7 4\" stroke=\"#e2e8f0\" stroke-width=\"2\" fill=\"none\"/><text x=\"75\" y=\"124\" text-anchor=\"middle\" font-size=\"14\" fill=\"#fbbf24\" font-weight=\"bold\">B · 4天</text><line x1=\"137\" y1=\"135\" x2=\"243\" y2=\"90\" stroke=\"#e2e8f0\" stroke-width=\"2\"/><path d=\"M243 90 l-7 -4 M243 90 l-7 4\" stroke=\"#e2e8f0\" stroke-width=\"2\" fill=\"none\"/><text x=\"190\" y=\"128\" text-anchor=\"middle\" font-size=\"14\" fill=\"#fbbf24\" font-weight=\"bold\">D · 2天</text><line x1=\"277\" y1=\"80\" x2=\"313\" y2=\"80\" stroke=\"#e2e8f0\" stroke-width=\"2\"/><path d=\"M313 80 l-7 -4 M313 80 l-7 4\" stroke=\"#e2e8f0\" stroke-width=\"2\" fill=\"none\"/><text x=\"295\" y=\"68\" text-anchor=\"middle\" font-size=\"14\" fill=\"#fbbf24\" font-weight=\"bold\">E · 2天</text><circle cx=\"30\" cy=\"45\" r=\"17\" fill=\"#1e293b\" stroke=\"#e2e8f0\" stroke-width=\"2\"/><text x=\"30\" y=\"50\" text-anchor=\"middle\" font-size=\"14\" fill=\"#fff\" font-weight=\"bold\">1</text><circle cx=\"120\" cy=\"45\" r=\"17\" fill=\"#1e293b\" stroke=\"#e2e8f0\" stroke-width=\"2\"/><text x=\"120\" y=\"50\" text-anchor=\"middle\" font-size=\"14\" fill=\"#fff\" font-weight=\"bold\">2</text><circle cx=\"120\" cy=\"135\" r=\"17\" fill=\"#1e293b\" stroke=\"#e2e8f0\" stroke-width=\"2\"/><text x=\"120\" y=\"140\" text-anchor=\"middle\" font-size=\"14\" fill=\"#fff\" font-weight=\"bold\">3</text><circle cx=\"260\" cy=\"80\" r=\"17\" fill=\"#1e293b\" stroke=\"#e2e8f0\" stroke-width=\"2\"/><text x=\"260\" y=\"85\" text-anchor=\"middle\" font-size=\"14\" fill=\"#fff\" font-weight=\"bold\">4</text><circle cx=\"330\" cy=\"80\" r=\"17\" fill=\"#1e293b\" stroke=\"#e2e8f0\" stroke-width=\"2\"/><text x=\"330\" y=\"85\" text-anchor=\"middle\" font-size=\"14\" fill=\"#fff\" font-weight=\"bold\">5</text></svg>"
+  },
+  {
+   "id": "q5",
+   "kind": "choice",
+   "category": "新题·今晚知识点【依据】工管·成本管理·单选·待官方大纲",
+   "prompt": "施工过程中发现本月材料费已经超过计划，马上查原因并调整后面的采购安排，这体现的是成本控制的（ ）",
+   "options": [
+    "动态控制",
+    "事后算账",
+    "只靠财务部门管",
+    "干完再考核"
+   ]
+  },
+  {
+   "id": "q6",
+   "kind": "choice",
+   "category": "新题·英语今晚单词【依据】英语·词汇",
+   "prompt": "今晚单词 principle 在句子“Honesty is an important principle in business.”中的意思是（ ）",
+   "options": [
+    "校长",
+    "原则",
+    "主要的",
+    "练习"
+   ]
+  },
+  {
+   "id": "q7",
+   "kind": "term",
+   "category": "复习题·管理学真题名解45池头号（2001–2023年间约考10次，档案口径，具体年份待核对）【依据】管理学·控制·名解",
+   "prompt": "名词解释：同期控制。写出定义，并写1–2个要点。"
+  },
+  {
+   "id": "q8",
+   "kind": "short",
+   "category": "复习题·第2讲干系人与项目经理（顽固错点回访）【依据】工管·组织与项目经理·问答·待官方大纲",
+   "prompt": "写出项目经理的三重角色。"
+  }
+ ]
+}

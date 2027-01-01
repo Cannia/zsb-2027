@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30 21:40",
+ "updated_at": "2027-01-01 21:40",
  "milestones": {
   "prereg_start": "2027-01-12",
   "pay_deadline": "2027-01-23",
@@ -7,12 +7,20 @@
  },
  "pending_sets": [
   {
+   "set_id": "2027-01-01_daily",
+   "title": "第15讲·成本管理六步与成本控制",
+   "date": "2027-01-01",
+   "type": "lecture",
+   "question_count": 8,
+   "tag": "今日新套"
+  },
+  {
    "set_id": "2026-12-30_daily",
    "title": "第14讲·进度控制与实际进度比较",
    "date": "2026-12-30",
    "type": "lecture",
    "question_count": 8,
-   "tag": "今日新套"
+   "tag": "待作答"
   },
   {
    "set_id": "2026-12-29_daily",
